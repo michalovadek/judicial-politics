@@ -157,7 +157,7 @@ comp |>
 | legislative supermajority | German Constitutional Court | consensus candidates; party quotas |
 | judicial council | Italy, Spain, much of Latin America | insulation; risk of corporatism or capture |
 | mixed, each branch appoints a share | Spanish and Italian constitutional courts | each appointer picks allies |
-| election | 38 US states incl. retention votes, Bolivia, Mexico | accountability; campaign money |
+| election | ~38 US states, Bolivia, Mexico | accountability; campaign money |
 
 ## Appointment procedures {.smaller}
 
@@ -169,7 +169,7 @@ comp |>
 
     -   but judges with different selectors bring distinct voices, which can enhance deliberation [@tiede2020mixed]
 
--   more veto players =\> more moderate judges
+-   more veto players tends to produce more moderate judges
 
 ## Judicial councils
 
@@ -274,16 +274,6 @@ ECtHR judges had their tenures increased from 6 to 9 but made non-renewable
 
 : Interaction of renewal opportunities and transparency for judges' incentives to appease principals [@dunoff2017judicial]
 
-## The monitoring toolkit {.smaller}
-
-| tool | who uses it | what it reveals or punishes |
-|------|------|------|
-| reappointment and promotion | governments, court presidents, councils | rewards deference [@ramseyer2001why] |
-| transparency of votes and dissents | everyone | who voted how; dissents at the ECtHR, none at the CJEU |
-| performance evaluation and case statistics | councils, ministries | speed and output, not direction |
-| disciplinary regimes | councils, special chambers | misconduct and sometimes the content of rulings |
-| budgets and staffing | legislatures, ministries | capacity; hits the whole institution |
-
 ## Judicial exits
 
 -   in established democracies judges are rarely forced out of office through removal procedures
@@ -316,13 +306,13 @@ ECtHR judges had their tenures increased from 6 to 9 but made non-renewable
 
 -   tried out in revolutionary France (1790) and Central America post Spanish independence [@driscoll2015judicial]
 
--   38 US states hold elections, including retention elections, for their supreme courts [@brusgard2025only]
+-   38 US states hold elections, including retention elections, for their supreme courts
 
     -   elected and appointed state judges behave differently in sentencing and discrimination cases [@lim2013preferences; @lim2015judge; @besley2013implementation]
 
-    -   the 2025 Wisconsin Supreme Court election saw over 100 million USD in campaign spending [@bauer2025billionaires]
+    -   the 2025 Wisconsin Supreme Court election saw over 100 million USD in campaign spending
 
-    -   Kansas voters rejected direct elections for supreme court justices in August 2026 [@kansassecretaryofstate20262026]
+    -   Kansas voters rejected direct elections for supreme court justices in August 2026 
 
 ::: notes
 the 2025 Wisconsin figure was roughly double the previous record of 51 million USD, set in Wisconsin in 2023. Wisconsin has a population of less than 6 million (cf UK almost 70)
@@ -348,13 +338,13 @@ the 2025 Wisconsin figure was roughly double the previous record of 51 million U
 
     -   candidates pre-screened by evaluation committees of the three branches; no party labels on the ballot
 
--   turnout was only around 13 percent of eligible voters [@aljazeera2025turnout]
+-   turnout was only around 13 percent of eligible voters
 
 ## Electing judges outside the US: Mexico {.smaller}
 
 -   the winners overwhelmingly aligned with the governing party Morena
 
--   a 2026 reform moved the election of the remaining posts from 2027 to 2028 [@presidenciadelarepublica2026decreto]
+-   a 2026 reform moved the election of the remaining posts from 2027 to 2028
 
 -   the stated aims were to democratize an elitist judiciary and end corruption
 
@@ -371,7 +361,5 @@ the 2025 Wisconsin figure was roughly double the previous record of 51 million U
 -   Bolivia's 2011 reform left no untouched comparison group, so @driscoll2015judicial compare surveys before and after
 
 -   this requires that nothing else changed at the same time for the treated group only
-
-## Can judges be made accountable without being made dependent?
 
 ## References

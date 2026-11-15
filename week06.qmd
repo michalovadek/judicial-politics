@@ -6,8 +6,6 @@ A key mechanism through which politicians keep judges in check is the appointmen
 
 {{< include _readings/week06.md >}}
 
-<!--
 ## Lecture slides
 
 [Week 6](lectures/06-appoint-monitor.html)
--->
