@@ -6,8 +6,6 @@ What is the relationship between courts, legislatures and executives, and what h
 
 {{< include _readings/week07.md >}}
 
-<!--
 ## Lecture slides
 
 [Week 7](lectures/07-curbing-backsliding.html)
--->

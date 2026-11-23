@@ -129,19 +129,13 @@ source("utils/globals.R")
 
     -   in today's EU social policy, codification and override of rulings have both become unlikely [@martinsen2015judicial]
 
-## The override incongruity {.smaller}
-
 -   in the US, by contrast, Congress overrode Supreme Court statutory decisions routinely in the 1970s and 1980s [@eskridge1991overriding; @uribe2014influence]
 
     -   overrides peaked in the 1990s and have fallen off sharply since 1998 [@christiansen2014congressional]
 
--   so the system where override is least feasible is the one where the court looks most responsive to it
-
--   **observational equivalence**: zero observed overrides is consistent with perfect anticipation and with no constraint at all; only variation in signals, or the rare off-path case, can tell them apart
-
 ## The friendly court {.smaller}
 
--   consistent with the majoritarian court, the US Supreme Court strikes fewer laws when distant from Congress [@segal2011congress]
+-   the US Supreme Court strikes fewer laws when distant from Congress [@segal2011congress]
 
     -   a "friendly" judicial intervention can be particularly valuable when it concerns constitutional interpretation that would be otherwise difficult to legislate away (e.g. *Roe* and *Dobbs*)
 
@@ -165,53 +159,19 @@ source("utils/globals.R")
 
     -   limiting jurisdiction and powers
 
-## The court-curbing toolkit {.smaller}
+## Poland, 2015-2019
 
-| target | tools |
-|------|------|
-| composition | packing, retirement-age cuts, captured appointment bodies, transfers |
-| jurisdiction | stripping subject matter, restricting standing, special tribunals |
-| operation | budget cuts, disciplinary regimes, court presidents' powers, caseload manipulation |
-| decisions | override, constitutional amendment, non-compliance, unpublished rulings |
-| legitimacy | "enemies of the people" rhetoric, smear campaigns, judicial elections |
+-   the Law and Justice government curbed the courts [@pech2021poland]
 
--   the tools are old; in the 2010s they were used together and openly
+    -   it ignored Constitutional Tribunal rulings, then captured the Tribunal
 
-## Attacks on courts {.smaller}
+    -   parliament chose the judges on the judicial council
 
-| case | tools | outcome |
-|--------------------|----------------------------------------------------|----------------------------|
-| Hungary 2010-13 | jurisdiction stripped, court enlarged, retirement age cut | captured, partly reversed in 2026 |
-| Poland 2015-23 | elected judges not sworn in, council captured, disciplinary chamber | tribunal captured, CJEU fines, frozen funds |
-| Turkey 2010, 2016 on | court and council reshaped; 4,000+ judges and prosecutors dismissed | captured |
-| Venezuela 2004 | Supreme Tribunal enlarged from 20 to 32 | captured |
-| El Salvador 2021 | constitutional chamber removed on the new assembly's first day | captured |
+    -   Supreme Court judges' retirement age was cut retroactively
 
-::: notes
-Castillo-Ortiz (2019) shows how illiberal governments in Hungary, Poland and Turkey gained leverage over constitutional judges and limited the courts' powers. In Poland, where the government lacked a constitutional majority, this took more complex and legally dubious strategies, such as amending the Constitutional Tribunal Act. Bugarič and Ginsburg (2016) describe how several postcommunist governments moved to pack their courts.
+    -   a new disciplinary regime could sanction judges for their rulings
 
-Hungary: after Tisza won a two-thirds majority in April 2026, the 17th Amendment (July 2026) restored the pre-2012 Constitutional Court rules, lifted limits on review of public finance laws and reinstated the age limit of 70, ending four judges' mandates.
-
-Poland: President Nawrocki vetoed the judicial council reform in February 2026. The Sejm elected eight Tribunal judges in 2026, but Nawrocki swore in only three, and the Tribunal's president has refused entry to four who took their oath without him.
-:::
-
-## Attacks on courts {.smaller}
-
-| case | tools | outcome |
-|--------------------|----------------------------------------------------|----------------------------|
-| Israel 2023-25 | reasonableness standard abolished, selection committee reshaped | first struck down in 2024, second not yet in force |
-| United States 1937, 2025-26 | court-packing plan; injunction limits, impeachment calls | 1937 plan failed, 2025 bill passed House |
-| United Kingdom 2016-24 | "enemies of the people"; limits on review remedies; Rwanda Act ouster | rhetoric loud, curbing modest |
-
-::: notes
-Israel: the Supreme Court struck down the reasonableness amendment 8-7 on 1 January 2024. The March 2025 law giving politicians more seats on the Judicial Selection Committee takes effect with the next Knesset. In December 2025 the court unanimously annulled the dismissal of the Attorney General.
-
-United States: the House passed the No Rogue Rulings Act 219-213 in April 2025, and Republicans filed impeachment articles against Judge Boasberg. In Trump v. CASA (June 2025) the Supreme Court itself curbed universal injunctions by lower courts.
-
-United Kingdom: the Safety of Rwanda Act 2024 told courts to treat Rwanda as safe and barred challenges on that ground. It was repealed in December 2025.
-:::
-
-## Why attack, why refrain, how courts respond {.smaller}
+## Why attack, why refrain {.smaller}
 
 -   **why attack**
 
@@ -223,17 +183,13 @@ United Kingdom: the Safety of Rwanda Act 2024 told courts to treat Rwanda as saf
 
     -   attacks often come from populist leaders and use populist rhetoric [@voeten2020populism]
 
-## Why attack, why refrain, how courts respond {.smaller}
+## Why attack, why refrain {.smaller}
 
 -   **why refrain**
 
     -   electoral costs, if voters punish attacks [@driscoll2023costs]
 
-    -   international audiences: the EU, the ECtHR, investors
-
     -   insurance, since parties that may lose power value courts as a forum to challenge the winners [@ginsburg2003judicial]
-
--   **how courts respond**: defect [@helmke2002logic], restrain themselves [@stiansen2020backlash], resist openly or exit
 
 # Backlash and backsliding
 
@@ -264,7 +220,7 @@ United Kingdom: the Safety of Rwanda Act 2024 told courts to treat Rwanda as saf
 ![ECtHR judgments against the UK from @donald2025compliance](img/ukice-echr-24.jpg)
 
 ::: notes
-The ECtHR found at least one violation in 4 of its 10 UK judgments in 2025, up from 1 in 2024.
+The ECtHR found at least one violation in 4 of its 10 UK judgments in 2025, up from 1 of 3 in 2024.
 :::
 
 ## Judicialization and politicization {.smaller}
@@ -304,30 +260,6 @@ The ECtHR found at least one violation in 4 of its 10 UK judgments in 2025, up f
     -   e.g. the near total delegitimization of the Polish Constitutional Court in recent years, conservative backlash in Israel, Turkey and elsewhere
     -   open question whether backlash and counter movements will sustain judicialization or reverse it through institutional attacks
 
-## The EU's rule-of-law toolbox {.smaller}
-
--   **Article 7 TEU** was triggered against Poland (2017) and Hungary (2018) but never reached sanctions
-
-    -   finding a breach needs unanimity minus the target, and the Polish procedure was closed in 2024
-
-    -   the Hungarian procedure remains open after the 2026 change of government
-
--   **infringement actions**: the Commission takes the member state to the CJEU – Hungary's retirement-age cut (2012), Poland's Supreme Court law (2019) and disciplinary regime (2021)
-
-## The EU's rule-of-law toolbox {.smaller}
-
--   **preliminary references**: national judges ask the CJEU whether their own country's judicial reforms are compatible with EU law, turning Luxembourg into an ally of domestic courts
-
--   **conditionality** has let the EU withhold funds for rule-of-law breaches since 2021
-
-    -   Hungary lost access to billions until the measures were lifted in October 2026
-
-    -   Poland's recovery funds were frozen under separate conditions until 2024
-
--   in *Xero Flor* (2021) the ECtHR found a Tribunal bench with an irregularly elected judge was not "established by law"
-
--   the tools bite slowly, mostly after the capture is complete
-
 # Capture
 
 ## What is capture?
@@ -360,7 +292,7 @@ The ECtHR found at least one violation in 4 of its 10 UK judgments in 2025, up f
 
     -   mayors play no direct role in judges' careers
 
--   de jure separation is not sufficient to capture intended benefits of judicial independence – and these are democracies
+-   de jure separation is not sufficient to capture intended benefits of judicial independence
 
 ## Regression discontinuity {.smaller}
 
@@ -373,7 +305,5 @@ The ECtHR found at least one violation in 4 of its 10 UK judgments in 2025, up f
 -   used for the Indian and Brazilian results [@pobletecazenave2025do; @lambais2023judicial]
 
 -   what to check: enough close races? anything else changing at the threshold? manipulation of who wins?
-
-## Why do governments that could ignore courts bother to capture them?
 
 ## References
