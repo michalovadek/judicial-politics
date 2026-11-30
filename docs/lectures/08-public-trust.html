@@ -141,6 +141,9 @@
       margin-right: 0; 
     }
   </style>
+  <script src="../site_libs/quarto-diagram/mermaid.min.js"></script>
+  <script src="../site_libs/quarto-diagram/mermaid-init.js"></script>
+  <link href="../site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
 </head>
 <body class="quarto-light">
   <div class="reveal">
@@ -159,116 +162,75 @@ Dr Michal Ovádek
 </div>
 
 </section>
-<section id="legitimacy-and-public-support" class="slide level2 center">
-<h2>Legitimacy and public support</h2>
+<section id="why-would-courts-care-what-the-public-thinks" class="slide level2 center">
+<h2>Why would courts care what the public thinks?</h2>
 <ul>
-<li><p>what are the determinants of public support for courts?</p></li>
-<li><p>to what extent are courts immune from changes in public opinion?</p></li>
-<li><p>this week: why and how public support matters for courts, what it is made of, how courts cultivate it and how we measure it</p></li>
+<li><p>courts rule on questions of high political stakes, often against those in power</p></li>
+<li><p>this week: why and how public support is supposed to matter for courts, whether courts have it and whether it protects them</p></li>
 </ul>
 </section>
 <section>
-<section id="why-support-matters-for-courts" class="title-slide slide level1 center">
-<h1>Why support matters for courts</h1>
+<section id="why-support-matters" class="title-slide slide level1 center">
+<h1>Why support matters</h1>
 
+</section>
+<section id="the-weakest-branch" class="slide level2 center">
+<h2>The weakest branch</h2>
+<ul>
+<li><p>courts depend on others to carry out their rulings <span class="citation" data-cites="vanberg2015constitutional">(<a href="#/references" role="doc-biblioref" onclick="">Vanberg 2015</a>)</span></p></li>
+<li><p>when a court rules against the government, the government can</p>
+<ul>
+<li><p>comply with the ruling</p></li>
+<li><p>not comply, by ignoring, evading or delaying it</p></li>
+<li><p>curb the court, by changing its jurisdiction, composition or resources</p></li>
+</ul></li>
+<li><p>so why would a government comply with a ruling it dislikes?</p></li>
+</ul>
 </section>
 <section id="public-support-as-a-source-of-judicial-power" class="slide level2 smaller center">
 <h2>Public support as a source of judicial power</h2>
 <ul>
-<li><p>the US Supreme Court’s power over the executive depends on <strong>the public</strong> being aware of the case <span class="citation" data-cites="carrubba2010executive">(<a href="#/references" role="doc-biblioref" onclick="">Carrubba and Zorn 2010</a>)</span></p></li>
-<li><p>in democracies, people generally hold courts in high regard <span class="citation" data-cites="vanberg2015constitutional">(<a href="#/references" role="doc-biblioref" onclick="">Vanberg 2015</a>)</span></p>
-<ul>
-<li>the US Supreme Court followed long-term trends in public opinion until the early 1980s <span class="citation" data-cites="mishler1993supreme">(<a href="#/references" role="doc-biblioref" onclick="">Mishler and Sheehan 1993</a>)</span></li>
-</ul></li>
-<li><p>attacking courts or ignoring their rulings can be politically costly <span class="citation" data-cites="vanberg2015constitutional">(<a href="#/references" role="doc-biblioref" onclick="">Vanberg 2015</a>)</span></p></li>
+<li><p>in democracies, people generally hold courts in high regard, so ignoring a ruling or attacking a court can be politically costly <span class="citation" data-cites="vanberg2015constitutional">(<a href="#/references" role="doc-biblioref" onclick="">Vanberg 2015</a>)</span></p></li>
+<li><p>legislators are less likely to evade a ruling when the public supports the court and can see what legislators do <span class="citation" data-cites="vanberg2001legislativejudicial">(<a href="#/references" role="doc-biblioref" onclick="">Vanberg 2001</a>)</span></p></li>
+<li><p>court-curbing proposals in the US Congress are driven by public discontent with the Supreme Court <span class="citation" data-cites="clark2010limits">(<a href="#/references" role="doc-biblioref" onclick="">Clark 2010</a>)</span></p></li>
+<li><p>public support for judicial independence sets its practical limit <span class="citation" data-cites="clark2010limits">(<a href="#/references" role="doc-biblioref" onclick="">Clark 2010</a>)</span></p></li>
 </ul>
 </section>
-<section id="trust-across-institutions" class="slide level2 smaller center">
-<h2>Trust across institutions</h2>
-<ul>
-<li><p>across 33 OECD countries in late 2025, 54% reported high or moderately high trust in the courts and judicial system, against 40% for the national government <span class="citation" data-cites="oecd2026oecd">(<a href="#/references" role="doc-biblioref" onclick="">OECD 2026</a>)</span></p>
-<ul>
-<li>Denmark: 77% for the courts, 44% for the government</li>
-</ul></li>
-<li><p>the same ordering holds in Britain: in a 2026 British Election Study sample, the Supreme Court was the most trusted of six institutions and political parties the least <span class="citation" data-cites="ovadek2026contagion">(<a href="#/references" role="doc-biblioref" onclick="">Ovádek and Perrett 2026</a>)</span></p></li>
-<li><p>in 30 of 33 OECD countries, courts are trusted more than parliament and government <span class="citation" data-cites="oecd2026oecd">(<a href="#/references" role="doc-biblioref" onclick="">OECD 2026</a>)</span></p></li>
-</ul>
+<section id="how-support-protects-courts" class="slide level2 center">
+<h2>How support protects courts</h2>
+<div class="cell" data-reveal="true" data-fig-width="10" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class=""><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart LR
+  R[ruling against&lt;br/&gt;the government] --&gt; C[comply]
+  R --&gt; N[not comply]
+  R --&gt; K[curb the court]
+  R ~~~ S[public support&lt;br/&gt;and awareness]
+  N --&gt; P[political cost]
+  K --&gt; P
+  S --&gt;|raises| P
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
 </section>
-<section id="is-trust-in-courts-its-own-thing" class="slide level2 smaller center">
-<h2>Is trust in courts its own thing?</h2>
+<section id="diffuse-and-specific-support" class="slide level2 smaller center">
+<h2>Diffuse and specific support</h2>
 <ul>
-<li><p>trust in parliaments and in courts tends to move together <span class="citation" data-cites="oecd2024oecd">(<a href="#/references" role="doc-biblioref" onclick="">OECD 2024</a>)</span>, which has two readings</p>
+<li><p><strong>diffuse support</strong> is attachment to what an institution is, not what it does <span class="citation" data-cites="easton1975reassessment">(<a href="#/references" role="doc-biblioref" onclick="">Easton 1975</a>)</span></p>
 <ul>
-<li><p><strong>elite contagion</strong>: one governing establishment, so distrust of one branch spreads to the others</p></li>
-<li><p><strong>institutional substitution</strong>: checks and balances, so distrust of one branch raises trust in the branch that constrains it</p></li>
+<li><p>a “reservoir of favorable attitudes or good will” that helps people accept decisions they oppose</p></li>
+<li><p>long discontent can still erode it</p></li>
 </ul></li>
-<li><p>a British Election Study experiment on Parliament, the UK Supreme Court and the ECtHR <span class="citation" data-cites="ovadek2026contagion">(<a href="#/references" role="doc-biblioref" onclick="">Ovádek and Perrett 2026</a>)</span></p>
+<li><p><strong>specific support</strong> is satisfaction with an institution’s outputs and performance <span class="citation" data-cites="easton1975reassessment">(<a href="#/references" role="doc-biblioref" onclick="">Easton 1975</a>)</span></p>
 <ul>
-<li><p>an unpopular parliamentary decision lowered trust in the courts more than in Parliament</p></li>
-<li><p>an unpopular ruling lowered trust in that court and others, not in Parliament</p></li>
-<li><p>popular decisions, party cues and information on judges’ conduct did not move trust</p></li>
+<li>for courts, it is often measured by whether people think the court is doing a good job</li>
 </ul></li>
-<li><p>the reservoir of goodwill can be drained by decisions the courts never made</p></li>
-</ul>
-</section>
-<section id="support-as-a-shield" class="slide level2 smaller center">
-<h2>Support as a shield</h2>
-<ul>
-<li><p>public support makes enforcement more likely and makes legislators wary of open defiance <span class="citation" data-cites="vanberg2001legislativejudicial">(<a href="#/references" role="doc-biblioref" onclick="">Vanberg 2001</a>)</span></p></li>
-<li><p>does support deter court curbing?</p>
-<ul>
-<li><p>in experiments, US voters punish incumbents who attack courts, and court supporters punish most <span class="citation" data-cites="driscoll2023costs">(<a href="#/references" role="doc-biblioref" onclick="">Driscoll and Nelson 2023</a>)</span></p></li>
-<li><p>co-partisans punish less, and party and issue positions matter more</p></li>
-<li><p>but Americans back curbing the Supreme Court when they disagree with its rulings <span class="citation" data-cites="bartels2020curbing">(<a href="#/references" role="doc-biblioref" onclick="">Bartels and Johnston 2020</a>)</span></p></li>
-<li><p>Germans with populist attitudes would curb the constitutional court like any other institution <span class="citation" data-cites="peffley2024populism">(<a href="#/references" role="doc-biblioref" onclick="">Peffley and Rohrschneider 2024</a>)</span></p></li>
-<li><p>the shield holds only where the public values the institution over the outcome</p></li>
-</ul></li>
-</ul>
-</section>
-<section id="courts-track-public-opinion" class="slide level2 smaller center">
-<h2>Courts track public opinion</h2>
-<ul>
-<li><p>if support is a resource, courts should protect it, and the evidence suggests they do</p>
-<ul>
-<li><p>the US Supreme Court’s decisions move with public mood over time <span class="citation" data-cites="mishler1993supreme casillas2011how">(<a href="#/references" role="doc-biblioref" onclick="">Mishler and Sheehan 1993</a>; <a href="#/references" role="doc-biblioref" onclick="">Casillas, Enns, and Wohlfarth 2011</a>)</span></p></li>
-<li><p>the US Supreme Court is most constrained by outside pressure when others must implement its rulings <span class="citation" data-cites="hall2014semiconstrained">(<a href="#/references" role="doc-biblioref" onclick="">Hall 2014</a>)</span></p></li>
-<li><p>unpopular courts behave differently when the public is paying attention <span class="citation" data-cites="krehbiel2021public">(<a href="#/references" role="doc-biblioref" onclick="">Krehbiel 2021</a>)</span></p></li>
-</ul></li>
-<li><p>a court that tracks opinion may keep its support but gives up the counter-majoritarian role that justified it</p></li>
-</ul>
-</section>
-<section id="maintaining-public-support" class="slide level2 smaller center">
-<h2>Maintaining public support</h2>
-<ul>
-<li><p>to maintain diffuse support, it is arguably in courts’ long-term interests to stay ideologically <strong>close to the median</strong> voter</p></li>
-<li><p>courts can offer compensation to the “losers” to increase acceptance <span class="citation" data-cites="gonzalezocantos2019compensation">(<a href="#/references" role="doc-biblioref" onclick="">Gonzalez-Ocantos and Dinas 2019</a>)</span></p></li>
-<li><p>courts might care less about maintaining public support when</p>
-<ul>
-<li><p>they are aligned with the executive (for enforcement)</p></li>
-<li><p>the public is not paying attention (but see <span class="citation" data-cites="casillas2011how">Casillas, Enns, and Wohlfarth (<a href="#/references" role="doc-biblioref" onclick="">2011</a>)</span>)</p></li>
-<li><p>public opinion is less important (autocracies)</p></li>
-</ul></li>
-</ul>
-</section>
-<section id="maintaining-public-support-1" class="slide level2 center">
-<h2>Maintaining public support</h2>
-
-<img data-src="img/scotus-median-voter.jpg" class="r-stretch quarto-figure-center"><p class="caption">SCOTUS v. the public <span class="citation" data-cites="jessee2022decadelong">(<a href="#/references" role="doc-biblioref" onclick="">Jessee, Malhotra, and Sen 2022</a>)</span></p></section></section>
-<section>
-<section id="what-support-is-made-of" class="title-slide slide level1 center">
-<h1>What support is made of</h1>
-
-</section>
-<section id="legitimacy" class="slide level2 center">
-<h2>Legitimacy</h2>
-<blockquote>
-<p>Legitimacy is a psychological property of an authority, institution, or social arrangement that leads those connected to it to believe that it is appropriate, proper, and just. <span class="citation" data-cites="tyler2006psychological">(<a href="#/references" role="doc-biblioref" onclick="">Tyler 2006</a>)</span></p>
-</blockquote>
-<ul>
-<li><p>sometimes used interchangeably with “authority” and “diffuse support”</p>
-<ul>
-<li>conceptually different from “specific support” (but measurement difficulties)</li>
-</ul></li>
+<li><p>diffuse support and <strong>legitimacy</strong> are often used interchangeably, especially by Gibson and colleagues</p></li>
 </ul>
 </section>
 <section id="judicial-legitimacy" class="slide level2 center">
@@ -276,131 +238,51 @@ Dr Michal Ovádek
 <ul>
 <li><p>unlike democratic parliaments and executives, most courts cannot derive their legitimacy from electoral mandates</p></li>
 <li><p>at the same time, courts rely on diffuse support for effectiveness more than other branches</p></li>
-<li><p>particularly important when constituents disagree over a policy decision <span class="citation" data-cites="gibson2014losing">(<a href="#/references" role="doc-biblioref" onclick="">Gibson, Lodge, and Woodson 2014</a>)</span></p></li>
+<li><p>the US Supreme Court needs some support because it must sometimes stand against public opinion <span class="citation" data-cites="caldeira1992etiology">(<a href="#/references" role="doc-biblioref" onclick="">Caldeira and Gibson 1992</a>)</span></p></li>
 </ul>
 </section>
-<section id="sources-of-judicial-legitimacy" class="slide level2 smaller center">
-<h2>Sources of judicial legitimacy</h2>
+<section id="if-the-theory-is-right" class="slide level2 center">
+<h2>If the theory is right</h2>
 <ul>
-<li><p>traditionally, legalism and <strong>legal symbols</strong> are seen as the main source of legitimacy, as in positivity theory <span class="citation" data-cites="gibson2014losing gibson2017reconsidering">(<a href="#/references" role="doc-biblioref" onclick="">Gibson, Lodge, and Woodson 2014</a>; <a href="#/references" role="doc-biblioref" onclick="">Gibson and Nelson 2017</a>)</span></p>
-<ul>
-<li><p>symbols make courts seem fairer and <strong>different from politics</strong></p></li>
-<li><p>awareness means more exposure to symbols and a “reservoir of goodwill”</p></li>
-<li><p>but in Norway and Portugal, partisan framing of a ruling lowers acceptance while policy framing does not <span class="citation" data-cites="magalhaes2023beyond">(<a href="#/references" role="doc-biblioref" onclick="">Magalhães et al. 2023</a>)</span></p></li>
-</ul></li>
-<li><p>on the rival <strong>ideological</strong> account, Americans ascribe less legitimacy to the Supreme Court when they think they disagree with it <span class="citation" data-cites="bartels2013ideological">(<a href="#/references" role="doc-biblioref" onclick="">Bartels and Johnston 2013</a>)</span></p></li>
+<li><p>courts should enjoy diffuse support, not only approval of their recent rulings</p></li>
+<li><p>that support should not simply follow agreement with rulings or party loyalty</p></li>
+<li><p>it should deter governments from ignoring rulings and from curbing courts</p></li>
+<li><p>courts should act to protect it</p></li>
 </ul>
-</section>
-<section id="where-does-support-come-from" class="slide level2 smaller center">
-<h2>Where does support come from?</h2>
-<table class="caption-top">
-<colgroup>
-<col style="width: 28%">
-<col style="width: 72%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>source of support</th>
-<th>claim</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>legal symbols</td>
-<td>exposure to courts builds a reservoir of goodwill</td>
-</tr>
-<tr class="even">
-<td>ideological agreement</td>
-<td>people support courts they agree with, as after <em>Dobbs</em> <span class="citation" data-cites="gibson2024losing">(<a href="#/references" role="doc-biblioref" onclick="">Gibson 2024</a>)</span></td>
-</tr>
-<tr class="odd">
-<td>partisan alignment</td>
-<td>in Argentina, trust in courts fell among government supporters after rulings checked the government <span class="citation" data-cites="gandur2025trust">(<a href="#/references" role="doc-biblioref" onclick="">Gandur 2025</a>)</span></td>
-</tr>
-<tr class="even">
-<td>institutional quality</td>
-<td>in Europe, independent and accountable judiciaries are trusted more <span class="citation" data-cites="garoupa2021public">(<a href="#/references" role="doc-biblioref" onclick="">Garoupa and Magalhães 2021</a>)</span></td>
-</tr>
-<tr class="odd">
-<td>awareness</td>
-<td>to know courts is to love them, or not <span class="citation" data-cites="levendusky2024has">(<a href="#/references" role="doc-biblioref" onclick="">Levendusky et al. 2024</a>)</span></td>
-</tr>
-<tr class="even">
-<td>democratic values</td>
-<td>commitment to democracy supports independent courts, or not</td>
-</tr>
-<tr class="odd">
-<td>identity cues</td>
-<td>judges’ identities signal fairness</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="political-foundations" class="slide level2 smaller center">
-<h2>Political foundations</h2>
-<ul>
-<li><p>we would expect that individuals holding <strong>democratic values</strong> are more supportive of judicial independence <span class="citation" data-cites="caldeira1992etiology">(<a href="#/references" role="doc-biblioref" onclick="">Caldeira and Gibson 1992</a>)</span></p>
-<ul>
-<li><p><span class="citation" data-cites="bartels2023can">Bartels, Horowitz, and Kramon (<a href="#/references" role="doc-biblioref" onclick="">2023</a>)</span> find no evidence that democratic values softened partisan backlash after Kenya’s 2017 election rulings</p></li>
-<li><p><span class="citation" data-cites="cheruvu2025partisanship">Cheruvu, Krehbiel, and Mussell (<a href="#/references" role="doc-biblioref" onclick="">2025</a>)</span> find that Hungarian opposition voters’ support for backlash against the CJEU depends on their commitment to democracy</p></li>
-</ul></li>
-<li><p>a study of 34 African countries shows that presidential <strong>co-partisanship decreases support</strong> for horizontal judicial power and increases it for vertical <span class="citation" data-cites="bartels2020does">(<a href="#/references" role="doc-biblioref" onclick="">Bartels and Kramon 2020</a>)</span></p>
-<ul>
-<li>support for courts depends on who is in power</li>
-</ul></li>
-</ul>
-</section>
-<section id="political-context" class="slide level2 smaller center">
-<h2>Political context</h2>
-<ul>
-<li><p>in line with positivity theory, greater <strong>awareness</strong> of a court should be associated with more support for its independence <span class="citation" data-cites="gibson2014losing">(<a href="#/references" role="doc-biblioref" onclick="">Gibson, Lodge, and Woodson 2014</a>)</span></p></li>
-<li><p><span class="citation" data-cites="gandur2025awareness">Gandur, Chewning, and Driscoll (<a href="#/references" role="doc-biblioref" onclick="">2025</a>)</span> show that this relationship is affected by the political context</p>
-<ul>
-<li><p>in Poland and Hungary, perceived <strong>executive influence</strong>, not awareness, goes with demand for judicial independence</p></li>
-<li><p><span class="citation" data-cites="demicheli2024public">De Micheli and Taylor (<a href="#/references" role="doc-biblioref" onclick="">2024</a>)</span> similarly find that more educated Latin Americans trust courts more only where institutions are strong</p></li>
-</ul></li>
-<li><p>identification with the AfD lowers trust in Germany’s Federal Constitutional Court <span class="citation" data-cites="arzheimer2025identification">(<a href="#/references" role="doc-biblioref" onclick="">Arzheimer 2025</a>)</span></p></li>
-<li><p>illiberal views about justice go with lower trust in the EU, the ECtHR and national courts <span class="citation" data-cites="voeten2022is">(<a href="#/references" role="doc-biblioref" onclick="">Voeten 2022</a>)</span></p></li>
-</ul>
-</section>
-<section id="anti-system-parties" class="slide level2 center">
-<h2>Anti-system parties</h2>
+</section></section>
+<section>
+<section id="do-courts-have-support" class="title-slide slide level1 center">
+<h1>Do courts have support?</h1>
 
-<img data-src="img/afd-trust-fcc.jpg" class="r-stretch quarto-figure-center"><p class="caption">Trust in the Federal Constitutional Court among AfD identifiers and others, 2013–2017 <span class="citation" data-cites="arzheimer2025identification">(<a href="#/references" role="doc-biblioref" onclick="">Arzheimer 2025</a>)</span></p></section>
-<section id="perceptions-of-judicial-fairness" class="slide level2 smaller center">
-<h2>Perceptions of judicial fairness</h2>
+</section>
+<section id="measuring-support" class="slide level2 smaller center">
+<h2>Measuring support</h2>
 <ul>
-<li><p>judges’ identity categories operate as ideological cues affecting perceptions of judicial fairness <span class="citation" data-cites="bracic2023because">(<a href="#/references" role="doc-biblioref" onclick="">Bracic et al. 2023</a>)</span></p>
+<li><p>the standard legitimacy battery asks about abolishing the court, curbing its jurisdiction, trusting it and its involvement in politics <span class="citation" data-cites="gibson2003measuring">(<a href="#/references" role="doc-biblioref" onclick="">Gibson, Caldeira, and Spence 2003</a>)</span></p></li>
+<li><p>most cross-national surveys ask a single question about trust or confidence in the courts</p>
 <ul>
-<li><p>marginalized identities increase Democrats’ perceptions of fairness, impartiality and trust in SCOTUS</p></li>
-<li><p>Republicans see gay judges as less fair and impartial than straight judges</p></li>
+<li><p>a US study finds that confidence in the Supreme Court mostly reflects satisfaction with its current performance <span class="citation" data-cites="gibson2003measuring">(<a href="#/references" role="doc-biblioref" onclick="">Gibson, Caldeira, and Spence 2003</a>)</span></p></li>
+<li><p><span class="citation" data-cites="hemrajani2026trust">Hemrajani (<a href="#/references" role="doc-biblioref" onclick="">2026</a>)</span> finds the trust item is a valid and comparable measure of legitimacy</p></li>
 </ul></li>
-<li><p>the public does not seek descriptive representation as such <span class="citation" data-cites="bracic2023because">(<a href="#/references" role="doc-biblioref" onclick="">Bracic et al. 2023</a>)</span></p>
-<ul>
-<li>people prefer judges who (they assume) will think like them, not just look like them</li>
-</ul></li>
+<li><p>measurement models can combine surveys that ask different questions in different years <span class="citation" data-cites="claassen2019estimating">(<a href="#/references" role="doc-biblioref" onclick="">Claassen 2019</a>)</span></p></li>
 </ul>
 </section>
-<section id="descriptive-representation-and-trust" class="slide level2 smaller center">
-<h2>Descriptive representation and trust</h2>
+<section id="comparative-public-trust-in-courts" class="slide level2 smaller center">
+<h2>Comparative public trust in courts</h2>
 <ul>
-<li><p>does a bench that looks like the public earn more trust from it?</p></li>
-<li><p>Black respondents rated the US federal courts as more legitimate when told about Black judges, and white respondents as less legitimate <span class="citation" data-cites="scherer2010does">(<a href="#/references" role="doc-biblioref" onclick="">Scherer and Curry 2010</a>)</span></p></li>
-<li><p><span class="citation" data-cites="moyer2026does">Moyer (<a href="#/references" role="doc-biblioref" onclick="">2026</a>)</span> finds women on the federal bench raise trust only slightly, briefly and among Democrats</p></li>
-<li><p>race representation splits Black and white respondents, while gender representation barely moves trust</p></li>
+<li><p>millions of survey responses combined into comparable yearly estimates of trust in courts for 169 countries <span class="citation" data-cites="ovadek2026comparative">(<a href="#/references" role="doc-biblioref" onclick="">Ovádek and Yüksel 2026</a>)</span></p></li>
+<li><p><a href="https://trustincourts.netlify.app/" class="uri">https://trustincourts.netlify.app/</a>: an annual trust estimate for each country, with its uncertainty</p>
+<ul>
+<li>compare countries, follow one country over time, and set trust in courts against trust in the national parliament</li>
+</ul></li>
+<li><p>a starting point for a research paper on why trust differs between countries or moves within one</p></li>
 </ul>
 </section>
-<section id="international-courts-and-public-opinion" class="slide level2 center">
-<h2>International courts and public opinion</h2>
-<ul>
-<li><p>support for international courts is context dependent</p>
-<ul>
-<li>evidence that complementarity arguments raise support for the ICC is modest and varies by country <span class="citation" data-cites="zvobgo2025complementarity">(<a href="#/references" role="doc-biblioref" onclick="">Zvobgo and Chaudoin 2025</a>)</span></li>
-</ul></li>
-<li><p>but public confidence in the ICC goes with confidence in national courts and the UN <span class="citation" data-cites="stappert2025between">(<a href="#/references" role="doc-biblioref" onclick="">Stappert and Verhaegen 2025</a>)</span></p></li>
-</ul>
-<aside class="notes">
-<p>Zvobgo and Chaudoin (2025) find only modest evidence that complementarity arguments raise support for the ICC in five countries</p>
+<section id="trust-in-courts-in-eight-countries" class="slide level2 center">
+<h2>Trust in courts in eight countries</h2>
+
+<img data-src="img/oy-eight-countries.png" class="r-stretch quarto-figure-center"><p class="caption">Trust in courts, with the United States in red <span class="citation" data-cites="ovadek2026comparative">(<a href="#/references" role="doc-biblioref" onclick="">Ovádek and Yüksel 2026</a>)</span></p><aside class="notes">
+<p>Lines are estimates with 95% credible intervals. Grey bars show respondents per year. In 2024, levels range from 0.85 in Norway to 0.24 in Argentina. Trust fell in Argentina until 2002 and in Myanmar from 2019. Intervals widen where surveys are sparse.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -413,60 +295,166 @@ Dr Michal Ovádek
           display:block!important;
       }</style></aside>
 </section>
-<section id="measuring-legitimacy" class="slide level2 smaller center">
-<h2>Measuring legitimacy</h2>
-<ul>
-<li><p><strong>diffuse support</strong> (legitimacy) is loyalty to the institution regardless of what it does, while <strong>specific support</strong> is approval of its recent decisions</p></li>
-<li><p>the standard battery asks about abolishing the court, curbing its jurisdiction, trusting it and its involvement in politics <span class="citation" data-cites="gibson2003measuring">(<a href="#/references" role="doc-biblioref" onclick="">Gibson, Caldeira, and Spence 2003</a>)</span></p></li>
-<li><p>most cross-national surveys have a single item, “trust in the courts”, which critics say mixes the two <span class="citation" data-cites="gibson2003measuring">(<a href="#/references" role="doc-biblioref" onclick="">Gibson, Caldeira, and Spence 2003</a>)</span></p></li>
-<li><p><span class="citation" data-cites="hemrajani2026trust">Hemrajani (<a href="#/references" role="doc-biblioref" onclick="">2026</a>)</span> finds the trust item is a valid and comparable measure of legitimacy</p></li>
-<li><p>cross-national comparison needs the same questions asked at the same time; smoothing across surveys is one workaround <span class="citation" data-cites="claassen2019estimating">(<a href="#/references" role="doc-biblioref" onclick="">Claassen 2019</a>)</span></p></li>
-</ul>
-</section>
-<section id="trust-in-courts-over-time-and-across-countries" class="slide level2 smaller center">
-<h2>Trust in courts, over time and across countries</h2>
-<ul>
-<li><p><a href="https://trustincourts.netlify.app/" class="uri">https://trustincourts.netlify.app/</a>: an annual trust estimate for each country, with its uncertainty</p></li>
-<li><p>built by harmonizing surveys that ask different questions on different scales in different years, using a measurement model</p></li>
-<li><p>compare countries, follow one country over time, and set trust in courts against trust in the national parliament</p></li>
-<li><p>a starting point for a research paper on why trust differs between countries or moves within one</p></li>
-</ul>
-</section></section>
-<section>
-<section id="how-courts-reach-the-public" class="title-slide slide level1 center">
-<h1>How courts reach the public</h1>
+<section id="has-trust-in-courts-fallen" class="slide level2 center">
+<h2>Has trust in courts fallen?</h2>
 
+<img data-src="img/oy-trend-1995.png" class="r-stretch quarto-figure-center"><p class="caption">Mean trust in courts across all countries and across the same 57 countries <span class="citation" data-cites="ovadek2026comparative">(<a href="#/references" role="doc-biblioref" onclick="">Ovádek and Yüksel 2026</a>)</span></p><aside class="notes">
+<p>Across the same 57 countries, trust rose by 0.03 (95% interval 0.02 to 0.05). Trust rose in 61% of 105 countries since the early 2000s. Countries added in the 1990s start lower, later ones higher.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
-<section id="how-courts-reach-the-public-1" class="slide level2 smaller center">
-<h2>How courts reach the public</h2>
+<section id="courts-and-parliament" class="slide level2 center">
+<h2>Courts and parliament</h2>
 <ul>
-<li><p>what the public knows of courts mostly arrives through the media, and courts manage that</p></li>
-<li><p>Germany’s Federal Constitutional Court issues press releases more often for rulings that change the status quo <span class="citation" data-cites="meyer2020judicial">(<a href="#/references" role="doc-biblioref" onclick="">Meyer 2020</a>)</span></p></li>
-<li><p>the Mexican Supreme Court promoted its rulings to the press selectively, believing this would build its authority <span class="citation" data-cites="staton2006constitutional">(<a href="#/references" role="doc-biblioref" onclick="">Staton 2006</a>)</span></p></li>
-<li><p>the UK Supreme Court streams its hearings and hands down judgments on camera; the US Supreme Court still refuses cameras</p></li>
-<li><p>being elected adds to US state courts’ legitimacy, while campaign contributions reduce it and attack ads matter little <span class="citation" data-cites="gibson2012electing">(<a href="#/references" role="doc-biblioref" onclick="">Gibson 2012</a>)</span></p></li>
-<li><p>many Americans cannot name a Supreme Court justice, though recall questions understate what they know <span class="citation" data-cites="gibson2009knowing">(<a href="#/references" role="doc-biblioref" onclick="">Gibson and Caldeira 2009</a>)</span></p></li>
+<li><p>across 33 OECD countries in late 2025, 54% reported high or moderately high trust in the courts, against 40% for the national government <span class="citation" data-cites="oecd2026oecd">(<a href="#/references" role="doc-biblioref" onclick="">OECD 2026</a>)</span></p></li>
+<li><p>in 30 of 33 OECD countries, courts are trusted more than parliament and government <span class="citation" data-cites="oecd2026oecd">(<a href="#/references" role="doc-biblioref" onclick="">OECD 2026</a>)</span></p></li>
+<li><p>worldwide, courts are trusted more than parliament in 89% of country-years <span class="citation" data-cites="ovadek2026comparative">(<a href="#/references" role="doc-biblioref" onclick="">Ovádek and Yüksel 2026</a>)</span></p></li>
 </ul>
-</section></section>
-<section>
-<section id="rulings-that-land-mid-survey" class="title-slide slide level1 center">
-<h1>Rulings that land mid-survey</h1>
-
 </section>
-<section id="rulings-that-land-mid-survey-1" class="slide level2 smaller center">
-<h2>Rulings that land mid-survey</h2>
+<section id="courts-and-parliament-1" class="slide level2 center">
+<h2>Courts and parliament</h2>
+
+<img data-src="img/oy-courts-parliament.png" class="r-stretch quarto-figure-center"><p class="caption">Trust in courts and in parliament <span class="citation" data-cites="ovadek2026comparative">(<a href="#/references" role="doc-biblioref" onclick="">Ovádek and Yüksel 2026</a>)</span></p><aside class="notes">
+<p>In the median country, yearly changes in both correlate at 0.53. Since 2006, parliament lost 0.04 in trust and courts gained 0.02.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="is-trust-in-courts-its-own-thing" class="slide level2 smaller center">
+<h2>Is trust in courts its own thing?</h2>
 <ul>
-<li><p>surveys take weeks to field, and if a ruling drops in the middle, respondents interviewed before and after can be compared as if randomly assigned</p>
+<li><p>trust in parliaments and in courts tends to move together <span class="citation" data-cites="oecd2024oecd ovadek2026comparative">(<a href="#/references" role="doc-biblioref" onclick="">OECD 2024</a>; <a href="#/references" role="doc-biblioref" onclick="">Ovádek and Yüksel 2026</a>)</span>, which has two readings</p>
 <ul>
-<li>the <strong>unexpected event during survey design</strong> <span class="citation" data-cites="munoz2020unexpected">(<a href="#/references" role="doc-biblioref" onclick="">Muñoz, Falcó-Gimeno, and Hernández 2020</a>)</span></li>
+<li><p><strong>elite contagion</strong>: one governing establishment, so distrust of one branch spreads to the others</p></li>
+<li><p><strong>institutional substitution</strong>: checks and balances, so distrust of one branch raises trust in the branch that constrains it</p></li>
 </ul></li>
-<li><p>the design assumes the ruling was unexpected, interview timing is as good as random and nothing else changed</p></li>
-<li><p>applied to Argentine rulings by <span class="citation" data-cites="gandur2025trust">Gandur (<a href="#/references" role="doc-biblioref" onclick="">2025</a>)</span></p></li>
-<li><p>checks ask whether the before and after samples are alike and whether opinion was already trending</p></li>
+<li><p>in a British Election Study experiment, an unpopular parliamentary decision lowered trust in the courts more than in Parliament <span class="citation" data-cites="ovadek2026contagion">(<a href="#/references" role="doc-biblioref" onclick="">Ovádek and Perrett 2026</a>)</span></p></li>
+<li><p>the reservoir of goodwill can be drained by decisions the courts never made</p></li>
 </ul>
 </section>
-<section id="why-do-people-trust-the-branch-most-of-them-never-vote-for" class="slide level2 center">
-<h2>Why do people trust the branch most of them never vote for?</h2>
+<section id="where-does-legitimacy-come-from" class="slide level2 smaller center">
+<h2>Where does legitimacy come from?</h2>
+<ul>
+<li><p>traditionally, legalism and <strong>legal symbols</strong> are seen as the main source of legitimacy, as in positivity theory <span class="citation" data-cites="gibson2014losing gibson2017reconsidering">(<a href="#/references" role="doc-biblioref" onclick="">Gibson, Lodge, and Woodson 2014</a>; <a href="#/references" role="doc-biblioref" onclick="">Gibson and Nelson 2017</a>)</span></p>
+<ul>
+<li><p>symbols make courts seem fairer and <strong>different from politics</strong></p></li>
+<li><p>awareness means more exposure to symbols and a “reservoir of goodwill”</p></li>
+</ul></li>
+<li><p>on the rival <strong>ideological</strong> account, Americans ascribe less legitimacy to the Supreme Court when they think they disagree with it <span class="citation" data-cites="bartels2013ideological">(<a href="#/references" role="doc-biblioref" onclick="">Bartels and Johnston 2013</a>)</span></p></li>
+</ul>
+</section>
+<section id="partisan-alignment" class="slide level2 smaller center">
+<h2>Partisan alignment</h2>
+<ul>
+<li><p>support for courts depends on who is in power</p>
+<ul>
+<li><p>in 34 African countries, presidential <strong>co-partisanship decreases support</strong> for horizontal judicial power and increases it for vertical <span class="citation" data-cites="bartels2020does">(<a href="#/references" role="doc-biblioref" onclick="">Bartels and Kramon 2020</a>)</span></p></li>
+<li><p>in Argentina, trust in courts fell among government supporters after rulings checked the government <span class="citation" data-cites="gandur2025trust">(<a href="#/references" role="doc-biblioref" onclick="">Gandur 2025</a>)</span></p></li>
+</ul></li>
+<li><p>evidence that <strong>democratic values</strong> soften partisan reactions is mixed</p>
+<ul>
+<li><p>they did not soften partisan backlash after Kenya’s 2017 election rulings <span class="citation" data-cites="bartels2023can">(<a href="#/references" role="doc-biblioref" onclick="">Bartels, Horowitz, and Kramon 2023</a>)</span></p></li>
+<li><p>Hungarian opposition voters’ support for backlash against the CJEU depends on their commitment to democracy <span class="citation" data-cites="cheruvu2025partisanship">(<a href="#/references" role="doc-biblioref" onclick="">Cheruvu, Krehbiel, and Mussell 2025</a>)</span></p></li>
+</ul></li>
+</ul>
+</section>
+<section id="political-context" class="slide level2 smaller center">
+<h2>Political context</h2>
+<ul>
+<li><p>in line with positivity theory, greater <strong>awareness</strong> of a court should go with more support for its independence <span class="citation" data-cites="gibson2014losing">(<a href="#/references" role="doc-biblioref" onclick="">Gibson, Lodge, and Woodson 2014</a>)</span></p>
+<ul>
+<li><p>in Poland and Hungary, perceived <strong>executive influence</strong>, not awareness, goes with demand for judicial independence <span class="citation" data-cites="gandur2025awareness">(<a href="#/references" role="doc-biblioref" onclick="">Gandur, Chewning, and Driscoll 2025</a>)</span></p></li>
+<li><p>more educated Latin Americans trust courts more only where institutions are strong <span class="citation" data-cites="demicheli2024public">(<a href="#/references" role="doc-biblioref" onclick="">De Micheli and Taylor 2024</a>)</span></p></li>
+</ul></li>
+<li><p>identification with the AfD lowers trust in Germany’s Federal Constitutional Court <span class="citation" data-cites="arzheimer2025identification">(<a href="#/references" role="doc-biblioref" onclick="">Arzheimer 2025</a>)</span></p></li>
+<li><p>illiberal views about justice go with lower trust in the EU, the ECtHR and national courts <span class="citation" data-cites="voeten2022is">(<a href="#/references" role="doc-biblioref" onclick="">Voeten 2022</a>)</span></p></li>
+</ul>
+</section>
+<section id="anti-system-parties" class="slide level2 center">
+<h2>Anti-system parties</h2>
+
+<img data-src="img/afd-trust-fcc.jpg" class="r-stretch quarto-figure-center"><p class="caption">Trust in the Federal Constitutional Court among AfD identifiers and others, 2013–2017 <span class="citation" data-cites="arzheimer2025identification">(<a href="#/references" role="doc-biblioref" onclick="">Arzheimer 2025</a>)</span></p></section>
+<section id="judges-identities" class="slide level2 smaller center">
+<h2>Judges’ identities</h2>
+<ul>
+<li><p>judges’ identity categories operate as ideological cues affecting perceptions of judicial fairness <span class="citation" data-cites="bracic2023because">(<a href="#/references" role="doc-biblioref" onclick="">Bracic et al. 2023</a>)</span></p>
+<ul>
+<li>people prefer judges who (they assume) will think like them, not just look like them</li>
+</ul></li>
+<li><p>Black respondents rated the US federal courts as more legitimate when told about Black judges, and white respondents as less legitimate <span class="citation" data-cites="scherer2010does">(<a href="#/references" role="doc-biblioref" onclick="">Scherer and Curry 2010</a>)</span></p></li>
+<li><p><span class="citation" data-cites="moyer2026does">Moyer (<a href="#/references" role="doc-biblioref" onclick="">2026</a>)</span> finds women on the federal bench raise trust only slightly, briefly and among Democrats</p></li>
+</ul>
+</section></section>
+<section>
+<section id="does-support-protect-courts" class="title-slide slide level1 center">
+<h1>Does support protect courts?</h1>
+
+</section>
+<section id="does-support-deter-governments" class="slide level2 center">
+<h2>Does support deter governments?</h2>
+<ul>
+<li><p>the US Supreme Court’s ability to constrain the executive depends critically on <strong>the public</strong> <span class="citation" data-cites="carrubba2010executive">(<a href="#/references" role="doc-biblioref" onclick="">Carrubba and Zorn 2010</a>)</span></p></li>
+<li><p>in experiments, US voters punish incumbents who attack courts, and court supporters punish most <span class="citation" data-cites="driscoll2023costs">(<a href="#/references" role="doc-biblioref" onclick="">Driscoll and Nelson 2023</a>)</span></p>
+<ul>
+<li>co-partisans punish less, and party and issue positions matter more</li>
+</ul></li>
+</ul>
+</section>
+<section id="when-the-shield-fails" class="slide level2 center">
+<h2>When the shield fails</h2>
+<ul>
+<li><p>Americans back curbing the Supreme Court when they disagree with its rulings <span class="citation" data-cites="bartels2020curbing">(<a href="#/references" role="doc-biblioref" onclick="">Bartels and Johnston 2020</a>)</span></p></li>
+<li><p>Germans with populist attitudes would curb the constitutional court like any other institution <span class="citation" data-cites="peffley2024populism">(<a href="#/references" role="doc-biblioref" onclick="">Peffley and Rohrschneider 2024</a>)</span></p></li>
+<li><p>the shield holds only where the public values the institution over the outcome</p></li>
+</ul>
+</section>
+<section id="courts-track-public-opinion" class="slide level2 smaller center">
+<h2>Courts track public opinion</h2>
+<ul>
+<li><p>the US Supreme Court’s decisions move with public mood over time <span class="citation" data-cites="mishler1993supreme casillas2011how">(<a href="#/references" role="doc-biblioref" onclick="">Mishler and Sheehan 1993</a>; <a href="#/references" role="doc-biblioref" onclick="">Casillas, Enns, and Wohlfarth 2011</a>)</span></p></li>
+<li><p>the US Supreme Court is most constrained by outside pressure when others must implement its rulings <span class="citation" data-cites="hall2014semiconstrained">(<a href="#/references" role="doc-biblioref" onclick="">Hall 2014</a>)</span></p></li>
+<li><p>unpopular courts behave differently when the public is paying attention <span class="citation" data-cites="krehbiel2021public">(<a href="#/references" role="doc-biblioref" onclick="">Krehbiel 2021</a>)</span></p></li>
+<li><p>a court that tracks opinion may keep its support but gives up the counter-majoritarian role that justified it</p></li>
+</ul>
+</section>
+<section id="staying-close-to-the-median" class="slide level2 center">
+<h2>Staying close to the median</h2>
+<ul>
+<li><p>to maintain diffuse support, it is arguably in courts’ long-term interests to stay ideologically <strong>close to the median</strong> voter</p></li>
+<li><p>courts can offer compensation to the “losers” to increase acceptance <span class="citation" data-cites="gonzalezocantos2019compensation">(<a href="#/references" role="doc-biblioref" onclick="">Gonzalez-Ocantos and Dinas 2019</a>)</span></p></li>
+</ul>
+</section>
+<section id="staying-close-to-the-median-1" class="slide level2 center">
+<h2>Staying close to the median</h2>
+
+<img data-src="img/scotus-median-voter.jpg" class="r-stretch quarto-figure-center"><p class="caption">SCOTUS v. the public <span class="citation" data-cites="jessee2022decadelong">(<a href="#/references" role="doc-biblioref" onclick="">Jessee, Malhotra, and Sen 2022</a>)</span></p></section>
+<section id="when-support-matters-less" class="slide level2 center">
+<h2>When support matters less</h2>
+<ul>
+<li><p>courts might care less about maintaining public support when</p>
+<ul>
+<li><p>they are aligned with the executive (for enforcement)</p></li>
+<li><p>the public is not paying attention (but see <span class="citation" data-cites="casillas2011how">Casillas, Enns, and Wohlfarth (<a href="#/references" role="doc-biblioref" onclick="">2011</a>)</span>)</p></li>
+<li><p>public opinion is less important (autocracies)</p></li>
+</ul></li>
+</ul>
 </section>
 <section id="references" class="slide level2 smaller scrollable">
 <h2>References</h2>
@@ -506,29 +494,23 @@ Cheruvu, Sivaram, Jay N. Krehbiel, and Samantha Mussell. 2025. <span>“Partisan
 <div id="ref-claassen2019estimating" class="csl-entry" role="listitem">
 Claassen, Christopher. 2019. <span>“Estimating <span>Smooth</span> <span>Country</span>–<span>Year</span> <span>Panels</span> of <span>Public</span> <span>Opinion</span>.”</span> <em>Political Analysis</em> 27 (1): 1–20. <a href="https://doi.org/10.1017/pan.2018.32">https://doi.org/10.1017/pan.2018.32</a>.
 </div>
+<div id="ref-clark2010limits" class="csl-entry" role="listitem">
+Clark, Tom S. 2010. <em>The Limits of Judicial Independence</em>. Cambridge University Press. <a href="https://doi.org/10.1017/CBO9780511761867">https://doi.org/10.1017/CBO9780511761867</a>.
+</div>
 <div id="ref-demicheli2024public" class="csl-entry" role="listitem">
 De Micheli, David, and Whitney K. Taylor. 2024. <span>“Public <span>Trust</span> in <span>Latin</span> <span>America</span>’s <span>Courts</span>: <span>Do</span> <span>Institutions</span> <span>Matter</span>?”</span> <em>Government and Opposition</em> 59 (1): 146–67. <a href="https://doi.org/10.1017/gov.2022.6">https://doi.org/10.1017/gov.2022.6</a>.
 </div>
 <div id="ref-driscoll2023costs" class="csl-entry" role="listitem">
 Driscoll, Amanda, and Michael J. Nelson. 2023. <span>“The <span>Costs</span> of <span>Court</span> <span>Curbing</span>: <span>Evidence</span> from the <span>United</span> <span>States</span>.”</span> <em>The Journal of Politics</em> 85 (2): 609–24. <a href="https://doi.org/10.1086/723021">https://doi.org/10.1086/723021</a>.
 </div>
+<div id="ref-easton1975reassessment" class="csl-entry" role="listitem">
+Easton, David. 1975. <span>“A Re-Assessment of the Concept of Political Support.”</span> <em>British Journal of Political Science</em> 5 (4): 435–57. <a href="https://doi.org/10.1017/S0007123400008309">https://doi.org/10.1017/S0007123400008309</a>.
+</div>
 <div id="ref-gandur2025trust" class="csl-entry" role="listitem">
 Gandur, Martín. 2025. <span>“Trust in the Judiciary and Partisan Reactions to Judicial Checks: Evidence from Argentina.”</span> <em>British Journal of Political Science</em> 55: e126. <a href="https://doi.org/10.1017/S0007123425100781">https://doi.org/10.1017/S0007123425100781</a>.
 </div>
 <div id="ref-gandur2025awareness" class="csl-entry" role="listitem">
 Gandur, Martín, Taylor Kinsley Chewning, and Amanda Driscoll. 2025. <span>“Awareness of Executive Interference and the Demand for Judicial Independence: Evidence from Four Constitutional Courts.”</span> <em>Journal of Law and Courts</em> 13 (1): 122–47. <a href="https://doi.org/10.1017/jlc.2024.20">https://doi.org/10.1017/jlc.2024.20</a>.
-</div>
-<div id="ref-garoupa2021public" class="csl-entry" role="listitem">
-Garoupa, Nuno, and Pedro C. Magalhães. 2021. <span>“Public Trust in the <span>European</span> Legal Systems: Independence, Accountability and Awareness.”</span> <em>West European Politics</em> 44 (3): 690–713. <a href="https://doi.org/10.1080/01402382.2020.1715605">https://doi.org/10.1080/01402382.2020.1715605</a>.
-</div>
-<div id="ref-gibson2012electing" class="csl-entry" role="listitem">
-Gibson, James L. 2012. <em>Electing Judges: The Surprising Effects of Campaigning on Judicial Legitimacy</em>. University of Chicago Press. <a href="https://doi.org/10.7208/chicago/9780226291109.001.0001">https://doi.org/10.7208/chicago/9780226291109.001.0001</a>.
-</div>
-<div id="ref-gibson2024losing" class="csl-entry" role="listitem">
-———. 2024. <span>“Losing Legitimacy: The Challenges of the Dobbs Ruling to Conventional Legitimacy Theory.”</span> <em>American Journal of Political Science</em> 68 (3): 1041–56. <a href="https://doi.org/10.1111/ajps.12834">https://doi.org/10.1111/ajps.12834</a>.
-</div>
-<div id="ref-gibson2009knowing" class="csl-entry" role="listitem">
-Gibson, James L., and Gregory A. Caldeira. 2009. <span>“Knowing the Supreme Court? A Reconsideration of Public Ignorance of the High Court.”</span> <em>The Journal of Politics</em> 71 (2): 429–41. <a href="https://doi.org/10.1017/S0022381609090379">https://doi.org/10.1017/S0022381609090379</a>.
 </div>
 <div id="ref-gibson2003measuring" class="csl-entry" role="listitem">
 Gibson, James L., Gregory A. Caldeira, and Lester Kenyatta Spence. 2003. <span>“Measuring Attitudes Toward the United States Supreme Court.”</span> <em>American Journal of Political Science</em> 47 (2): 354–67. <a href="https://doi.org/10.1111/1540-5907.00025">https://doi.org/10.1111/1540-5907.00025</a>.
@@ -554,23 +536,11 @@ Jessee, Stephen, Neil Malhotra, and Maya Sen. 2022. <span>“A Decade-Long Longi
 <div id="ref-krehbiel2021public" class="csl-entry" role="listitem">
 Krehbiel, Jay N. 2021. <span>“Public <span>Awareness</span> and the <span>Behavior</span> of <span>Unpopular</span> <span>Courts</span>.”</span> <em>British Journal of Political Science</em> 51 (4): 1601–19. <a href="https://doi.org/10.1017/S0007123419000723">https://doi.org/10.1017/S0007123419000723</a>.
 </div>
-<div id="ref-levendusky2024has" class="csl-entry" role="listitem">
-Levendusky, Matthew, Shawn Patterson Jr., Michele Margolis, Josh Pasek, Kenneth Winneg, and Kathleen H. Jamieson. 2024. <span>“Has the Supreme Court Become Just Another Political Branch? Public Perceptions of Court Approval and Legitimacy in a Post-Dobbs World.”</span> <em>Science Advances</em> 10 (10): eadk9590. <a href="https://doi.org/10.1126/sciadv.adk9590">https://doi.org/10.1126/sciadv.adk9590</a>.
-</div>
-<div id="ref-magalhaes2023beyond" class="csl-entry" role="listitem">
-Magalhães, Pedro C., Jon K. Skiple, Miguel M. Pereira, Sveinung Arnesen, and Henrik L. Bentsen. 2023. <span>“Beyond the Myth of Legality? Framing Effects and Public Reactions to High Court Decisions in Europe.”</span> <em>Comparative Political Studies</em> 56 (10): 1537–66. <a href="https://doi.org/10.1177/00104140231152769">https://doi.org/10.1177/00104140231152769</a>.
-</div>
-<div id="ref-meyer2020judicial" class="csl-entry" role="listitem">
-Meyer, Philipp. 2020. <span>“Judicial Public Relations: Determinants of Press Release Publication by Constitutional Courts.”</span> <em>Politics</em> 40 (4): 477–93. <a href="https://doi.org/10.1177/0263395719885753">https://doi.org/10.1177/0263395719885753</a>.
-</div>
 <div id="ref-mishler1993supreme" class="csl-entry" role="listitem">
 Mishler, William, and Reginald S. Sheehan. 1993. <span>“The Supreme Court as a Countermajoritarian Institution? The Impact of Public Opinion on Supreme Court Decisions.”</span> <em>American Political Science Review</em> 87 (1): 87–101. <a href="https://doi.org/10.2307/2938958">https://doi.org/10.2307/2938958</a>.
 </div>
 <div id="ref-moyer2026does" class="csl-entry" role="listitem">
 Moyer, Laura P. 2026. <span>“Does Descriptive Representation of Women on the Bench Improve Institutional Trust?”</span> <em>Journal of Law and Courts</em> 14 (1): 44–64. <a href="https://doi.org/10.1017/jlc.2025.8">https://doi.org/10.1017/jlc.2025.8</a>.
-</div>
-<div id="ref-munoz2020unexpected" class="csl-entry" role="listitem">
-Muñoz, Jordi, Albert Falcó-Gimeno, and Enrique Hernández. 2020. <span>“Unexpected Event During Survey Design: Promise and Pitfalls for Causal Inference.”</span> <em>Political Analysis</em> 28 (2): 186–206. <a href="https://doi.org/10.1017/pan.2019.27">https://doi.org/10.1017/pan.2019.27</a>.
 </div>
 <div id="ref-oecd2024oecd" class="csl-entry" role="listitem">
 OECD. 2024. <em>OECD Survey on Drivers of Trust in Public Institutions – 2024 Results</em>. OECD Publishing. <a href="https://doi.org/10.1787/9a20554b-en">https://doi.org/10.1787/9a20554b-en</a>.
@@ -581,20 +551,14 @@ OECD. 2024. <em>OECD Survey on Drivers of Trust in Public Institutions – 2024 
 <div id="ref-ovadek2026contagion" class="csl-entry" role="listitem">
 Ovádek, Michal, and Stuart Perrett. 2026. <span>“Contagion or Substitution? Experimental Evidence on Spillovers in Trust Between Legislative and Judicial Institutions.”</span> SocArXiv preprint. <a href="https://doi.org/10.31235/osf.io/suqz9_v2">https://doi.org/10.31235/osf.io/suqz9_v2</a>.
 </div>
+<div id="ref-ovadek2026comparative" class="csl-entry" role="listitem">
+Ovádek, Michal, and Umut Yüksel. 2026. <span>“Comparative Public Trust in Courts.”</span> Working paper.
+</div>
 <div id="ref-peffley2024populism" class="csl-entry" role="listitem">
 Peffley, Mark, and Robert Rohrschneider. 2024. <span>“Populism and <span>Support</span> for <span>Limiting</span> the <span>Power</span> of <span>Constitutional</span> <span>Courts</span>: <span>The</span> <span>Case</span> of <span>Germany</span>.”</span> <em>Political Behavior</em> 46 (4): 2497–2518. <a href="https://doi.org/10.1007/s11109-024-09928-8">https://doi.org/10.1007/s11109-024-09928-8</a>.
 </div>
 <div id="ref-scherer2010does" class="csl-entry" role="listitem">
 Scherer, Nancy, and Brett Curry. 2010. <span>“Does Descriptive Race Representation Enhance Institutional Legitimacy? The Case of the u.s. Courts.”</span> <em>The Journal of Politics</em> 72 (1): 90–104. <a href="https://doi.org/10.1017/S0022381609990491">https://doi.org/10.1017/S0022381609990491</a>.
-</div>
-<div id="ref-stappert2025between" class="csl-entry" role="listitem">
-Stappert, Nora, and Soetkin Verhaegen. 2025. <span>“Between Contestation and Support: Explaining Elites<span>’</span> Confidence in the International Criminal Court.”</span> <em>Law &amp; Social Inquiry</em> 50 (1): 249–83. <a href="https://doi.org/10.1017/lsi.2024.18">https://doi.org/10.1017/lsi.2024.18</a>.
-</div>
-<div id="ref-staton2006constitutional" class="csl-entry" role="listitem">
-Staton, Jeffrey K. 2006. <span>“Constitutional Review and the Selective Promotion of Case Results.”</span> <em>American Journal of Political Science</em> 50 (1): 98–112. <a href="https://doi.org/10.1111/j.1540-5907.2006.00172.x">https://doi.org/10.1111/j.1540-5907.2006.00172.x</a>.
-</div>
-<div id="ref-tyler2006psychological" class="csl-entry" role="listitem">
-Tyler, Tom R. 2006. <span>“Psychological Perspectives on Legitimacy and Legitimation.”</span> <em>Annual Review of Psychology</em> 57 (1): 375–400. <a href="https://doi.org/10.1146/annurev.psych.57.102904.190038">https://doi.org/10.1146/annurev.psych.57.102904.190038</a>.
 </div>
 <div id="ref-vanberg2001legislativejudicial" class="csl-entry" role="listitem">
 Vanberg, Georg. 2001. <span>“Legislative-Judicial Relations: A Game-Theoretic Approach to Constitutional Review.”</span> <em>American Journal of Political Science</em> 45 (2): 346–61. <a href="https://doi.org/10.2307/2669345">https://doi.org/10.2307/2669345</a>.
@@ -604,9 +568,6 @@ Vanberg, Georg. 2001. <span>“Legislative-Judicial Relations: A Game-Theoretic 
 </div>
 <div id="ref-voeten2022is" class="csl-entry" role="listitem">
 Voeten, Erik. 2022. <span>“Is the Public Backlash Against Globalization a Backlash Against Legalization and Judicialization?”</span> <em>International Studies Review</em> 24 (2): viac015. <a href="https://doi.org/10.1093/isr/viac015">https://doi.org/10.1093/isr/viac015</a>.
-</div>
-<div id="ref-zvobgo2025complementarity" class="csl-entry" role="listitem">
-Zvobgo, Kelebogile, and Stephen Chaudoin. 2025. <span>“Complementarity and Public Views on Overlapping International and Domestic Courts.”</span> <em>The Journal of Politics</em> 87 (3): 1028–44. <a href="https://doi.org/10.1086/732982">https://doi.org/10.1086/732982</a>.
 </div>
 </div>
 </section></section>

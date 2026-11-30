@@ -6,8 +6,6 @@ Courts are often said to hold a "reservoir of goodwill" that lets them prevail e
 
 {{< include _readings/week08.md >}}
 
-<!--
 ## Lecture slides
 
 [Week 8](lectures/08-public-trust.html)
--->

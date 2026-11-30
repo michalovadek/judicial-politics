@@ -96,7 +96,7 @@ flowchart LR
 
 -   **vagueness**: judges may write vaguer opinions where they fear defiance, hiding it from public view [@staton2008value]
 
--   **publicity**: courts use public hearings and press releases to draw public attention to their rulings [@krehbiel2016politics; @staton2006constitutional]
+-   **publicity**: courts use public hearings and press releases to draw public attention to their rulings [@krehbiel2016politics; @staton2006constitutional; @meyer2020judicial]
 
 -   **monitoring**: the Costa Rican Supreme Court built and publicized a compliance monitoring system, after which its orders were implemented faster [@gauri2015costa]
 
@@ -287,6 +287,8 @@ the chart shows nominal dollars, and presidential cycles draw more spending than
     -   US public mood recoils from Supreme Court decisions at first, then moves towards the Court's positions [@ura2014backlash]
 
     -   yet advances in gay rights provoked no opinion backlash [@bishin2016opinion]
+
+    -   in five European countries, acceptance of human rights rulings depends on the case outcome rather than on whether a European court overruled a national one [@madsen2022sovereignty]
 
 ## Four public reactions to a ruling {.smaller}
 
