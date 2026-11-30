@@ -85,7 +85,7 @@ flowchart LR
 
 -   at the same time, courts rely on diffuse support for effectiveness more than other branches
 
--   the US Supreme Court needs some support because it must sometimes stand against public opinion [@caldeira1992etiology]
+-   courts need diffuse support because they must sometimes stand against public opinion [@caldeira1992etiology]
 
 ## If the theory is right
 
@@ -119,11 +119,9 @@ flowchart LR
 
     -   compare countries, follow one country over time, and set trust in courts against trust in the national parliament
 
--   a starting point for a research paper on why trust differs between countries or moves within one
-
 ## Trust in courts in eight countries
 
-![Trust in courts, with the United States in red [@ovadek2026comparative]](img/oy-eight-countries.png)
+![Trust in courts across countries and time [@ovadek2026comparative]](img/oy-eight-countries.png)
 
 ::: notes
 Lines are estimates with 95% credible intervals. Grey bars show respondents per year. In 2024, levels range from 0.85 in Norway to 0.24 in Argentina. Trust fell in Argentina until 2002 and in Myanmar from 2019. Intervals widen where surveys are sparse.
@@ -139,15 +137,7 @@ Across the same 57 countries, trust rose by 0.03 (95% interval 0.02 to 0.05). Tr
 
 ## Courts and parliament
 
--   across 33 OECD countries in late 2025, 54% reported high or moderately high trust in the courts, against 40% for the national government [@oecd2026oecd]
-
--   in 30 of 33 OECD countries, courts are trusted more than parliament and government [@oecd2026oecd]
-
--   worldwide, courts are trusted more than parliament in 89% of country-years [@ovadek2026comparative]
-
-## Courts and parliament
-
-![Trust in courts and in parliament [@ovadek2026comparative]](img/oy-courts-parliament.png)
+![Worldwide, courts are trusted more than parliament in 89% of country-years [@ovadek2026comparative]](img/oy-courts-parliament.png)
 
 ::: notes
 In the median country, yearly changes in both correlate at 0.53. Since 2006, parliament lost 0.04 in trust and courts gained 0.02.
@@ -163,7 +153,7 @@ In the median country, yearly changes in both correlate at 0.53. Since 2006, par
 
 -   in a British Election Study experiment, an unpopular parliamentary decision lowered trust in the courts more than in Parliament [@ovadek2026contagion]
 
--   the reservoir of goodwill can be drained by decisions the courts never made
+-   the "reservoir of goodwill" can be drained by decisions outside the courts' power
 
 ## Where does legitimacy come from? {.smaller}
 
@@ -171,9 +161,13 @@ In the median country, yearly changes in both correlate at 0.53. Since 2006, par
 
     -   symbols make courts seem fairer and **different from politics**
 
-    -   awareness means more exposure to symbols and a "reservoir of goodwill"
+    -   awareness means more exposure to symbols => more diffuse support
 
 -   on the rival **ideological** account, Americans ascribe less legitimacy to the Supreme Court when they think they disagree with it [@bartels2013ideological]
+
+## Where does legitimacy come from? (UK experiment)
+
+![Effects on trust of decisions respondents agree (congruent) or disagree (incongruent) with, by deciding institution [@ovadek2026contagion]](img/contagion-effects.png)
 
 ## Partisan alignment {.smaller}
 
@@ -193,7 +187,7 @@ In the median country, yearly changes in both correlate at 0.53. Since 2006, par
 
 -   in line with positivity theory, greater **awareness** of a court should go with more support for its independence [@gibson2014losing]
 
-    -   in Poland and Hungary, perceived **executive influence**, not awareness, goes with demand for judicial independence [@gandur2025awareness]
+    -   in Poland and Hungary, perceived **executive interference**, not awareness, goes with demand for judicial independence [@gandur2025awareness]
 
     -   more educated Latin Americans trust courts more only where institutions are strong [@demicheli2024public]
 
@@ -237,7 +231,7 @@ In the median country, yearly changes in both correlate at 0.53. Since 2006, par
 
 -   the US Supreme Court's decisions move with public mood over time [@mishler1993supreme; @casillas2011how]
 
--   the US Supreme Court is most constrained by outside pressure when others must implement its rulings [@hall2014semiconstrained]
+-   the US Supreme Court is most constrained by outside pressure when other branches implement its rulings [@hall2014semiconstrained]
 
 -   unpopular courts behave differently when the public is paying attention [@krehbiel2021public]
 
