@@ -2,12 +2,10 @@
 title: "9: The Impact of Judicial Decisions"
 ---
 
-Do court rulings actually change anything? This week we examine the impact of judicial decisions on policy, behaviour, the economy and public opinion. We pay particular attention to whether and when rulings move public opinion, sometimes in unintended directions.
+Do court rulings actually change anything? This week we examine the impact of judicial decisions on policy, institutions, and public opinion. We pay particular attention to whether and when rulings move the latter, sometimes in unintended directions.
 
 {{< include _readings/week09.md >}}
 
-<!--
 ## Lecture slides
 
 [Week 9](lectures/09-impact.html)
--->

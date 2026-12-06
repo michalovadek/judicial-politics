@@ -141,6 +141,9 @@
       margin-right: 0; 
     }
   </style>
+  <script src="../site_libs/quarto-diagram/mermaid.min.js"></script>
+  <script src="../site_libs/quarto-diagram/mermaid-init.js"></script>
+  <link href="../site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
 </head>
 <body class="quarto-light">
   <div class="reveal">
@@ -159,31 +162,28 @@ Dr Michal Ovádek
 </div>
 
 </section>
-<section id="assessment" class="slide level2 center">
-<h2>Assessment</h2>
-<ul>
-<li><p>before you start writing, make sure to:</p>
-<ul>
-<li><p>read the Assessment page on the website extremely carefully</p></li>
-<li><p>read the FAQ page on the website</p></li>
-<li><p>consult the lecture slides on the research paper</p></li>
-</ul></li>
-</ul>
-</section>
-<section id="assessment-write-clearly" class="slide level2 smaller center">
-<h2>Assessment: write clearly</h2>
-<p><strong>What was the hypothesis in this paper?</strong></p>
-<blockquote>
-<p>South Africa is a noteworthy example of a country who created a constitutional court in order to successfully transition into democratization. This decision came at the cost of changing the jurisdictional scope and hierarchical standing of the Appellate division, now known as the Supreme Court of Appeal (SCA). This shift in the SCA’s jurisdictional scope and hierarchical standing allowed the Constitutional Court of South Africa (CC) to form a constitutional precedent, which I hypothesize increased the CC’s effectiveness and consequently contributed to South Africa’s successful transition into a democratic regime.</p>
-</blockquote>
+<section id="section" class="slide level2 center" data-background-image="img/survey-qr.png" data-background-size="contain" data-background-color="#361a54" data-footer="false" data-state="survey">
+<h2></h2>
+<style>
+.reveal-viewport.survey .slide-logo { display: none !important; }
+</style>
 </section>
 <section id="courts-without-democracy" class="slide level2 center">
 <h2>Courts without democracy</h2>
 <ul>
-<li><p>most theories of courts assume a liberal democracy: elected politicians, an independent judiciary, a public that can punish</p></li>
+<li><p>most theories of courts assume a liberal democracy with elected politicians, an independent judiciary and a public that can punish</p></li>
 <li><p>most of the world’s courts operate without at least one of those <span class="citation" data-cites="coppedge2026vdem">(<a href="#/references" role="doc-biblioref" onclick="">Coppedge et al. 2026</a>)</span></p></li>
-<li><p>this week: why autocrats build courts, what those courts do and when they turn on their makers</p></li>
-<li><p>and what this says about a literature written mostly about the US and Europe</p></li>
+<li><p>this week: why autocrats build courts, how they contain them and when courts bite</p></li>
+</ul>
+</section>
+<section id="what-is-an-autocracy" class="slide level2 center">
+<h2>What is an autocracy?</h2>
+<ul>
+<li><p>V-Dem distinguishes two types <span class="citation" data-cites="coppedge2026vdem">(<a href="#/references" role="doc-biblioref" onclick="">Coppedge et al. 2026</a>)</span></p>
+<ul>
+<li><p>in a <strong>closed autocracy</strong> there are no multiparty elections for the chief executive or the legislature</p></li>
+<li><p>in an <strong>electoral autocracy</strong> multiparty elections exist in law but fall short of being free and fair</p></li>
+</ul></li>
 </ul>
 </section>
 <section>
@@ -191,58 +191,60 @@ Dr Michal Ovádek
 <h1>Why autocrats build courts</h1>
 
 </section>
-<section id="what-are-courts-for-in-an-autocracy" class="slide level2 smaller center">
-<h2>What are courts for in an autocracy?</h2>
-<table class="caption-top">
-<colgroup>
-<col style="width: 24%">
-<col style="width: 34%">
-<col style="width: 42%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>function</th>
-<th>what the ruler gets</th>
-<th>examples</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>social control</td>
-<td>dissent handled as law, not repression</td>
-<td>Singapore’s defamation suits</td>
-</tr>
-<tr class="even">
-<td>legitimation</td>
-<td>power dressed as legality</td>
-<td>Marcos’s Philippines, Sadat’s Egypt <span class="citation" data-cites="ginsburg2008rule">(<a href="#/references" role="doc-biblioref" onclick="">Ginsburg and Moustafa 2008</a>)</span></td>
-</tr>
-<tr class="odd">
-<td>administrative discipline</td>
-<td>courts watch local officials</td>
-<td>China’s administrative litigation <span class="citation" data-cites="cao2023suing">(<a href="#/references" role="doc-biblioref" onclick="">Cao, Liu, and Zhou 2023</a>)</span></td>
-</tr>
-<tr class="even">
-<td>credible commitment</td>
-<td>investors trust property rights</td>
-<td>Egypt <span class="citation" data-cites="moustafa2003law">(<a href="#/references" role="doc-biblioref" onclick="">Moustafa 2003</a>)</span></td>
-</tr>
-<tr class="odd">
-<td>blame-shifting</td>
-<td>judges take the blame</td>
-<td>Egypt’s privatization and rent control <span class="citation" data-cites="moustafa2003law">(<a href="#/references" role="doc-biblioref" onclick="">Moustafa 2003</a>)</span></td>
-</tr>
-<tr class="even">
-<td>repressing rivals</td>
-<td>trials discipline insiders</td>
-<td><span class="citation" data-cites="shenbayh2018strategies">Shen-Bayh (<a href="#/references" role="doc-biblioref" onclick="">2018</a>)</span></td>
-</tr>
-</tbody>
-</table>
+<section id="courts-are-a-double-edged-sword" class="slide level2 center">
+<h2>Courts are a double-edged sword</h2>
+<div class="cell" data-reveal="true" data-fig-width="10" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class=""><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart LR
+  A[autocrat&lt;br/&gt;builds a court] --&gt; V[court needs&lt;br/&gt;some autonomy]
+  V --&gt; B[benefits&lt;br/&gt;for the regime]
+  V --&gt; R[risk of rulings&lt;br/&gt;against the regime]
+  R --&gt; C[regime contains&lt;br/&gt;the court]
+  R --&gt; K[court bites]
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<div style="font-size: 0.6em;">
+<p>See <span class="citation" data-cites="ginsburg2008rule">Ginsburg and Moustafa (<a href="#/references" role="doc-biblioref" onclick="">2008</a>)</span></p>
+</div>
+</section>
+<section id="courts-as-a-tool-of-rule" class="slide level2 center">
+<h2>Courts as a tool of rule</h2>
 <ul>
-<li>each function needs a somewhat believable court <span class="citation" data-cites="ginsburg2008rule moustafa2014law">(<a href="#/references" role="doc-biblioref" onclick="">Ginsburg and Moustafa 2008</a>; <a href="#/references" role="doc-biblioref" onclick="">Moustafa 2014</a>)</span></li>
+<li><p><strong>social control</strong>: courts help maintain order and sideline opponents <span class="citation" data-cites="ginsburg2008rule">(<a href="#/references" role="doc-biblioref" onclick="">Ginsburg and Moustafa 2008</a>)</span></p>
+<ul>
+<li>postcolonial African autocrats were more likely to use courts against rivals inside the ruling elite than against outsiders <span class="citation" data-cites="shenbayh2018strategies">(<a href="#/references" role="doc-biblioref" onclick="">Shen-Bayh 2018</a>)</span></li>
+</ul></li>
+<li><p><strong>legitimation</strong>: courts give the image of constraints on arbitrary rule <span class="citation" data-cites="ginsburg2008rule">(<a href="#/references" role="doc-biblioref" onclick="">Ginsburg and Moustafa 2008</a>)</span></p>
+<ul>
+<li>this only works if judges sometimes rule against the regime</li>
+</ul></li>
 </ul>
 </section>
+<section id="courts-as-a-tool-of-government" class="slide level2 center">
+<h2>Courts as a tool of government</h2>
+<ul>
+<li><p><strong>discipline</strong>: courts help rulers monitor their officials <span class="citation" data-cites="ginsburg2008rule">(<a href="#/references" role="doc-biblioref" onclick="">Ginsburg and Moustafa 2008</a>)</span></p>
+<ul>
+<li>Chinese local governments lose more often when cases are heard outside their county <span class="citation" data-cites="cao2023suing">(<a href="#/references" role="doc-biblioref" onclick="">Cao, Liu, and Zhou 2023</a>)</span></li>
+</ul></li>
+<li><p><strong>commitment</strong>: independent courts reassure investors</p>
+<ul>
+<li>Dubai gave its financial centre a separate common law system with its own courts <span class="citation" data-cites="carballo2007law">(<a href="#/references" role="doc-biblioref" onclick="">Carballo 2007</a>)</span></li>
+</ul></li>
+<li><p><strong>blame-shifting</strong>: judges carry out controversial reforms at a lower political cost <span class="citation" data-cites="ginsburg2008rule">(<a href="#/references" role="doc-biblioref" onclick="">Ginsburg and Moustafa 2008</a>)</span></p></li>
+</ul>
+</section>
+<section id="not-all-autocratic-courts-are-alike" class="slide level2 center">
+<h2>Not all autocratic courts are alike</h2>
+
+<img data-src="10-authoritarian-regimes_files/figure-revealjs/vdemregime-1.png" width="960" class="r-stretch quarto-figure-center"><p class="caption">Source: <span class="citation" data-cites="coppedge2026vdem">Coppedge et al. (<a href="#/references" role="doc-biblioref" onclick="">2026</a>)</span></p></section>
 <section id="insurance-theory-of-court-power" class="slide level2 center">
 <h2>Insurance theory of court power</h2>
 <ul>
@@ -272,21 +274,36 @@ Dr Michal Ovádek
 <section id="judicial-reform-in-mexico-1" class="slide level2 center">
 <h2>1994 judicial reform in Mexico</h2>
 
-<img data-src="img/zedillo.png" width="600" class="r-stretch quarto-figure-center"><p class="caption">Ernesto Zedillo during his presidency</p></section>
-<section id="independence-by-regime-type" class="slide level2 center">
-<h2>Independence by regime type</h2>
-
-<img data-src="10-authoritarian-regimes_files/figure-revealjs/vdemregime-1.png" width="960" class="r-stretch quarto-figure-center"><p class="caption">Source: <span class="citation" data-cites="coppedge2026vdem">Coppedge et al. (<a href="#/references" role="doc-biblioref" onclick="">2026</a>)</span></p></section>
-<section id="judicial-power-over-time" class="slide level2 center">
-<h2>Judicial power over time</h2>
-
-<img data-src="10-authoritarian-regimes_files/figure-revealjs/vdemautocracies-1.png" width="960" class="r-stretch quarto-figure-center"><p class="caption">Source: <span class="citation" data-cites="coppedge2026vdem">Coppedge et al. (<a href="#/references" role="doc-biblioref" onclick="">2026</a>)</span></p></section></section>
+<img data-src="img/zedillo.png" width="600" class="r-stretch quarto-figure-center"><p class="caption">Ernesto Zedillo during his presidency</p></section></section>
 <section>
-<section id="the-dual-state" class="title-slide slide level1 center">
-<h1>The dual state</h1>
+<section id="how-regimes-contain-courts" class="title-slide slide level1 center">
+<h1>How regimes contain courts</h1>
 
 </section>
-<section id="the-dual-state-1" class="slide level2 smaller center">
+<section id="rule-of-law-and-rule-by-law" class="slide level2 center">
+<h2>Rule of law and rule by law</h2>
+<ul>
+<li><p>under the <strong>rule of law</strong>, “the law is preeminent and can serve as a check against the abuse of power”</p></li>
+<li><p>under <strong>rule by law</strong>, “the law can serve as a mere tool for a government that suppresses in a legalistic fashion” <span class="citation" data-cites="tamanaha2004rule">(Li Shuguang, quoted in <a href="#/references" role="doc-biblioref" onclick="">Tamanaha 2004, 3</a>)</span></p></li>
+</ul>
+</section>
+<section id="how-do-regimes-contain-courts" class="slide level2 center">
+<h2>How do regimes contain courts?</h2>
+<ul>
+<li><p>regimes rarely need to attack judges openly <span class="citation" data-cites="ginsburg2008rule">(<a href="#/references" role="doc-biblioref" onclick="">Ginsburg and Moustafa 2008</a>)</span></p>
+<ul>
+<li><p>judges learn <strong>self-restraint</strong> where the regime’s core interests are at stake</p></li>
+<li><p>political cases go to special courts in a <strong>fragmented</strong> judicial system</p></li>
+<li><p>procedural rules limit <strong>access</strong> to courts</p></li>
+<li><p>the lawyers and activists who support courts are <strong>weakened</strong></p></li>
+</ul></li>
+</ul>
+</section>
+<section id="judicial-constraints-can-erode-quickly" class="slide level2 center">
+<h2>Judicial constraints can erode quickly</h2>
+
+<img data-src="10-authoritarian-regimes_files/figure-revealjs/vdemautocracies-1.png" width="960" class="r-stretch quarto-figure-center"><p class="caption">Source: <span class="citation" data-cites="coppedge2026vdem">Coppedge et al. (<a href="#/references" role="doc-biblioref" onclick="">2026</a>)</span></p></section>
+<section id="the-dual-state" class="slide level2 smaller center">
 <h2>The dual state</h2>
 <ul>
 <li><p>Fraenkel, writing from inside Nazi Germany, described two states in one <span class="citation" data-cites="fraenkel2017dual">(<a href="#/references" role="doc-biblioref" onclick="">Fraenkel 2017</a>)</span></p>
@@ -299,7 +316,6 @@ Dr Michal Ovádek
 <ul>
 <li>in China environmental litigation lets lawyers probe the boundary of what is politically possible <span class="citation" data-cites="stern2013environmental">(<a href="#/references" role="doc-biblioref" onclick="">Stern 2013</a>)</span></li>
 </ul></li>
-<li><p>for the study of courts it means that country-level independence scores average over two very different things</p></li>
 </ul>
 </section>
 <section id="judicial-independence-in-francoist-spain" class="slide level2 center">
@@ -324,23 +340,23 @@ Dr Michal Ovádek
 </ul></li>
 </ul>
 </section>
-<section id="china" class="slide level2 smaller center">
-<h2>China</h2>
-<ul>
-<li><p><strong>tying the autocrat’s hands</strong>: courts treat commercial cases more fairly where the party needs foreign investors <span class="citation" data-cites="wang2015tying">(<a href="#/references" role="doc-biblioref" onclick="">Wang 2015</a>)</span></p></li>
-<li><p><strong>suing the government</strong>: administrative litigation lets citizens challenge local officials; transferring such cases outside the local county raised the chance of the local government losing by about 4 percentage points <span class="citation" data-cites="cao2023suing">(<a href="#/references" role="doc-biblioref" onclick="">Cao, Liu, and Zhou 2023</a>)</span></p></li>
-<li><p><strong>anti-corruption and court bias</strong>: politically connected listed firms won more often in commercial disputes until the anti-corruption campaign after 2012 weakened the advantage <span class="citation" data-cites="zhang2023anticorruption">(<a href="#/references" role="doc-biblioref" onclick="">Zhang 2023</a>)</span></p></li>
-<li><p>courts work for the centre against local officials and connected firms, and stop where the centre’s own power begins</p></li>
-</ul>
-</section>
-<section id="rule-by-law-in-singapore" class="slide level2 smaller center">
+<section id="rule-by-law-in-singapore" class="slide level2 center">
 <h2>Rule by law in Singapore</h2>
 <ul>
 <li><p>Singapore has no special tribunals, and its courts rank highly for efficiency and reliability <span class="citation" data-cites="silverstein2008singapore">(<a href="#/references" role="doc-biblioref" onclick="">Silverstein 2008</a>)</span></p></li>
-<li><p>the same courts have bankrupted opposition politicians through defamation suits brought by ministers</p></li>
-<li><p>the regime uses legislation to police the press, lawyers, religion and public order <span class="citation" data-cites="rajah2012authoritarian">(<a href="#/references" role="doc-biblioref" onclick="">Rajah 2012</a>)</span></p></li>
+<li><p>the ruling party sidelined opponents through new laws and constitutional amendments while respecting formal judicial independence <span class="citation" data-cites="ginsburg2008rule">(<a href="#/references" role="doc-biblioref" onclick="">Ginsburg and Moustafa 2008</a>)</span></p></li>
 <li><p><strong>authoritarian rule of law</strong> uses legislation and legal procedure to make illiberal rule look legitimate <span class="citation" data-cites="rajah2012authoritarian">(<a href="#/references" role="doc-biblioref" onclick="">Rajah 2012</a>)</span></p></li>
-<li><p>Singapore’s courts score well on formal independence but do not constrain the government politically <span class="citation" data-cites="ginsburg2008rule">(<a href="#/references" role="doc-biblioref" onclick="">Ginsburg and Moustafa 2008</a>)</span></p></li>
+</ul>
+</section>
+<section id="weakening-support-networks" class="slide level2 center">
+<h2>Weakening support networks</h2>
+<ul>
+<li><p>courts rely on lawyers, activists and associations that bring cases and defend judges under attack <span class="citation" data-cites="ginsburg2008rule">(<a href="#/references" role="doc-biblioref" onclick="">Ginsburg and Moustafa 2008</a>)</span></p></li>
+<li><p>regimes can go after these networks instead of the courts</p>
+<ul>
+<li><p>Turkey has prosecuted lawyers on a large scale since the 2016 coup attempt</p></li>
+<li><p>Belarus has disbarred lawyers for apparently political reasons since 2020</p></li>
+</ul></li>
 </ul>
 </section></section>
 <section>
@@ -348,81 +364,51 @@ Dr Michal Ovádek
 <h1>When courts bite</h1>
 
 </section>
-<section id="when-do-courts-in-autocracies-bite" class="slide level2 smaller center">
-<h2>When do courts in autocracies bite?</h2>
-<table class="caption-top">
-<colgroup>
-<col style="width: 19%">
-<col style="width: 36%">
-<col style="width: 44%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>condition</th>
-<th>mechanism</th>
-<th>evidence</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>audiences</td>
-<td>a bar, press or public backs the judges</td>
-<td>Pakistan’s lawyers <span class="citation" data-cites="ghias2010miscarriage kureshi2021when">(<a href="#/references" role="doc-biblioref" onclick="">Ghias 2010</a>; <a href="#/references" role="doc-biblioref" onclick="">Kureshi 2021</a>)</span></td>
-</tr>
-<tr class="even">
-<td>low competition</td>
-<td>rulers interfere when the opposition might win</td>
-<td>Russia and Ukraine <span class="citation" data-cites="popova2010political">(<a href="#/references" role="doc-biblioref" onclick="">Popova 2010</a>)</span>, election fraud <span class="citation" data-cites="harvey2022can">(<a href="#/references" role="doc-biblioref" onclick="">Harvey 2022</a>)</span></td>
-</tr>
-<tr class="odd">
-<td>fragmentation</td>
-<td>divided rulers cannot punish judges</td>
-<td><span class="citation" data-cites="helmke2009regimes">(<a href="#/references" role="doc-biblioref" onclick="">Helmke and Rosenbluth 2009</a>)</span></td>
-</tr>
-<tr class="even">
-<td>elections</td>
-<td>independence reforms and support networks back judges</td>
-<td>Kenya 2017 <span class="citation" data-cites="gerzso2023judicial">(<a href="#/references" role="doc-biblioref" onclick="">Gerzso 2023</a>)</span></td>
-</tr>
-<tr class="odd">
-<td>international audiences</td>
-<td>investors, donors, accession talks</td>
-<td>Egypt’s investors <span class="citation" data-cites="moustafa2003law">(<a href="#/references" role="doc-biblioref" onclick="">Moustafa 2003</a>)</span></td>
-</tr>
-<tr class="even">
-<td>dual state</td>
-<td>independence survives in the normative state only</td>
-<td>Spain, Russia, China</td>
-</tr>
-</tbody>
-</table>
+<section id="chiles-constitutional-court" class="slide level2 center">
+<h2>Chile’s constitutional court</h2>
+<ul>
+<li><p>the junta’s 1980 constitution created a court that could uphold it even against the dictatorship <span class="citation" data-cites="barros2002constitutionalism">(<a href="#/references" role="doc-biblioref" onclick="">Barros 2002</a>)</span></p>
+<ul>
+<li><p>the court insisted on a tribunal to oversee the 1988 plebiscite</p></li>
+<li><p>Pinochet lost the plebiscite and Chile returned to democracy</p></li>
+</ul></li>
+<li><p>the ordinary courts did not constrain the regime, although they were formally independent <span class="citation" data-cites="ginsburg2008rule">(<a href="#/references" role="doc-biblioref" onclick="">Ginsburg and Moustafa 2008</a>)</span></p></li>
+</ul>
 </section>
-<section id="lawyers-against-the-regime" class="slide level2 smaller center">
+<section id="lawyers-against-the-regime" class="slide level2 center">
 <h2>Lawyers against the regime</h2>
 <ul>
+<li><p>judges become more assertive as the audiences they care about grow independent of the regime <span class="citation" data-cites="kureshi2021when">(<a href="#/references" role="doc-biblioref" onclick="">Kureshi 2021</a>)</span></p></li>
 <li><p>in 2007 lawyers protested for two years after Musharraf suspended Pakistan’s chief justice <span class="citation" data-cites="ghias2010miscarriage">(<a href="#/references" role="doc-biblioref" onclick="">Ghias 2010</a>)</span></p>
 <ul>
-<li><p>the chief justice was restored in 2009 after a lawyers’ long march</p></li>
-<li><p>in 2025 the 27th Amendment moved constitutional cases to a new Federal Constitutional Court <span class="citation" data-cites="malik2025shifting">(<a href="#/references" role="doc-biblioref" onclick="">Malik 2025</a>)</span></p></li>
+<li>the chief justice was restored in 2009 after a lawyers’ long march</li>
 </ul></li>
 <li><p>the <strong>legal complex</strong> of lawyers and judges drives advances or retreats from political liberalism <span class="citation" data-cites="halliday2007fighting">(<a href="#/references" role="doc-biblioref" onclick="">Halliday, Karpik, and Feeley 2007</a>)</span></p></li>
 </ul>
 </section>
-<section id="lawyers-against-the-regime-1" class="slide level2 smaller center">
-<h2>Lawyers against the regime</h2>
+<section id="when-rulers-are-weak-or-divided" class="slide level2 center">
+<h2>When rulers are weak or divided</h2>
 <ul>
-<li><p>the same complex can be captured when regimes prosecute or disbar lawyers</p>
+<li><p>judges usually challenge a regime’s core interests only when it appears to be on its way out <span class="citation" data-cites="ginsburg2008rule">(<a href="#/references" role="doc-biblioref" onclick="">Ginsburg and Moustafa 2008</a>)</span></p></li>
+<li><p>divided rulers find it harder to punish judges <span class="citation" data-cites="helmke2009regimes">(<a href="#/references" role="doc-biblioref" onclick="">Helmke and Rosenbluth 2009</a>)</span></p>
 <ul>
-<li><p>Turkey has prosecuted more than a thousand lawyers since the 2016 coup attempt <span class="citation" data-cites="humanrightswatch2019lawyers">(<a href="#/references" role="doc-biblioref" onclick="">Human Rights Watch 2019</a>)</span></p></li>
-<li><p>Belarus has disbarred lawyers for apparently political reasons since 2020 <span class="citation" data-cites="helsinkifoundationforhumanrights2021public">(<a href="#/references" role="doc-biblioref" onclick="">Helsinki Foundation for Human Rights 2021</a>)</span></p></li>
+<li>in Chile, pluralism within the junta made institutional limits possible <span class="citation" data-cites="barros2002constitutionalism">(<a href="#/references" role="doc-biblioref" onclick="">Barros 2002</a>)</span></li>
 </ul></li>
-<li><p>audiences matter because a judge who rules against the regime needs someone to notice</p></li>
 </ul>
 </section>
-<section id="elections-and-annulments" class="slide level2 smaller center">
+<section id="does-political-competition-help" class="slide level2 center">
+<h2>Does political competition help?</h2>
+<ul>
+<li><p>outside consolidated democracies, intense competition makes obedient courts more valuable to incumbents <span class="citation" data-cites="popova2010political">(<a href="#/references" role="doc-biblioref" onclick="">Popova 2010</a>)</span></p>
+<ul>
+<li>courts favoured pro-government candidates in competitive Ukraine but not in less competitive Russia</li>
+</ul></li>
+<li><p>formal independence reduces election fraud only when competition is low and the ruling party has little reason to intervene <span class="citation" data-cites="harvey2022can">(<a href="#/references" role="doc-biblioref" onclick="">Harvey 2022</a>)</span></p></li>
+</ul>
+</section>
+<section id="elections-and-annulments" class="slide level2 center">
 <h2>Elections and annulments</h2>
 <ul>
-<li><p>courts in competitive authoritarian and hybrid regimes are most exposed when they rule on elections, and that is also when they are most watched</p></li>
 <li><p>in 2017 Kenya’s Supreme Court annulled the presidential election, a first in Africa <span class="citation" data-cites="gerzso2023judicial">(<a href="#/references" role="doc-biblioref" onclick="">Gerzso 2023</a>)</span></p>
 <ul>
 <li>the opposition boycotted the rerun and the president attacked the judges</li>
@@ -431,30 +417,34 @@ Dr Michal Ovádek
 <ul>
 <li>the Supreme Court of Appeal upheld the ruling and the opposition won the rerun</li>
 </ul></li>
-<li><p>in both cases the outcome depended on whether the government complied and how the opposition and voters responded</p></li>
 </ul>
-</section>
-<section id="courts-in-the-global-south" class="slide level2 smaller center">
-<h2>Courts in the Global South</h2>
-<ul>
-<li><p>most research on courts takes North American and Western European democracies as its baseline <span class="citation" data-cites="riosfigueroa2025courts">(<a href="#/references" role="doc-biblioref" onclick="">Ríos-Figueroa and Shen-Bayh 2025</a>)</span></p></li>
-<li><p>most of the world’s courts sit in weaker states alongside customary and religious forums <span class="citation" data-cites="riosfigueroa2025courts">(<a href="#/references" role="doc-biblioref" onclick="">Ríos-Figueroa and Shen-Bayh 2025</a>)</span></p></li>
-<li><p>independence and compliance mean something different when the ruling party is the state and the state barely reaches the village</p></li>
-<li><p>research designs travel badly too, since court archives are patchy and records can vanish <span class="citation" data-cites="riosfigueroa2025courts">(<a href="#/references" role="doc-biblioref" onclick="">Ríos-Figueroa and Shen-Bayh 2025</a>)</span></p></li>
-<li><p>research on the Global South finds courts often effective by standards different from the North <span class="citation" data-cites="riosfigueroa2025courts">(<a href="#/references" role="doc-biblioref" onclick="">Ríos-Figueroa and Shen-Bayh 2025</a>)</span></p></li>
-<li><p>which findings about courts would you expect to hold in Lagos, Lahore or Lima?</p></li>
-</ul>
-</section>
-<section id="can-a-court-be-independent-in-an-undemocratic-state" class="slide level2 center">
-<h2>Can a court be independent in an undemocratic state?</h2>
+<aside class="notes">
+<p>V-Dem codes both countries as electoral autocracies in the year of the disputed election (Kenya 2017, Malawi 2019)</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="references" class="slide level2 smaller scrollable">
 <h2>References</h2>
 
 
 <div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list">
+<div id="ref-barros2002constitutionalism" class="csl-entry" role="listitem">
+Barros, Robert. 2002. <em>Constitutionalism and Dictatorship: Pinochet, the Junta, and the 1980 Constitution</em>. Cambridge University Press. <a href="https://doi.org/10.1017/CBO9780511606298">https://doi.org/10.1017/CBO9780511606298</a>.
+</div>
 <div id="ref-cao2023suing" class="csl-entry" role="listitem">
 Cao, Guangyu, Chenran Liu, and Li-An Zhou. 2023. <span>“Suing the Government Under Weak Rule of Law: Evidence from Administrative Litigation Reform in China.”</span> <em>Journal of Public Economics</em> 222: 104895. <a href="https://doi.org/10.1016/j.jpubeco.2023.104895">https://doi.org/10.1016/j.jpubeco.2023.104895</a>.
+</div>
+<div id="ref-carballo2007law" class="csl-entry" role="listitem">
+Carballo, Alejandro. 2007. <span>“The Law of the Dubai International Financial Centre: Common Law Oasis or Mirage Within the UAE?”</span> <em>Arab Law Quarterly</em> 21 (1): 91–104. <a href="https://doi.org/10.1163/026805507X197848">https://doi.org/10.1163/026805507X197848</a>.
 </div>
 <div id="ref-coppedge2026vdem" class="csl-entry" role="listitem">
 Coppedge, Michael et al. 2026. <span>“V-Dem Dataset V16.”</span> Varieties of Democracy (V-Dem) Project. <a href="https://doi.org/10.23696/vdemds26">https://doi.org/10.23696/vdemds26</a>.
@@ -486,35 +476,17 @@ Harvey, Cole J. 2022. <span>“Can Courts in Nondemocracies Deter Election Fraud
 <div id="ref-helmke2009regimes" class="csl-entry" role="listitem">
 Helmke, Gretchen, and Frances Rosenbluth. 2009. <span>“Regimes and the <span>Rule</span> of <span>Law</span>: <span>Judicial</span> <span>Independence</span> in <span>Comparative</span> <span>Perspective</span>.”</span> <em>Annual Review of Political Science</em> 12 (1): 345–66. <a href="https://doi.org/10.1146/annurev.polisci.12.040907.121521">https://doi.org/10.1146/annurev.polisci.12.040907.121521</a>.
 </div>
-<div id="ref-helsinkifoundationforhumanrights2021public" class="csl-entry" role="listitem">
-Helsinki Foundation for Human Rights. 2021. <span>“Public Statement on the Human Rights Situation in Belarus: Repressions Against Lawyers and Advocates.”</span> Helsinki Foundation for Human Rights, 4 March 2021. <a href="https://hfhr.pl/en/news/public-statement-on-the-human-rights-situation-in-belarus-repressions-against-lawyers-and-advocates">https://hfhr.pl/en/news/public-statement-on-the-human-rights-situation-in-belarus-repressions-against-lawyers-and-advocates</a>.
-</div>
 <div id="ref-hendley2022legal" class="csl-entry" role="listitem">
 Hendley, Kathryn. 2022. <span>“Legal Dualism as a Framework for Analyzing the Role of Law Under Authoritarianism.”</span> <em>Annual Review of Law and Social Science</em> 18 (1): 211–26. <a href="https://doi.org/10.1146/annurev-lawsocsci-050420-104012">https://doi.org/10.1146/annurev-lawsocsci-050420-104012</a>.
 </div>
-<div id="ref-humanrightswatch2019lawyers" class="csl-entry" role="listitem">
-Human Rights Watch. 2019. <span>“Lawyers on Trial: Abusive Prosecutions and Erosion of Fair Trial Rights in Turkey.”</span> Human Rights Watch. <a href="https://www.hrw.org/report/2019/04/10/lawyers-trial/abusive-prosecutions-and-erosion-fair-trial-rights-turkey">https://www.hrw.org/report/2019/04/10/lawyers-trial/abusive-prosecutions-and-erosion-fair-trial-rights-turkey</a>.
-</div>
 <div id="ref-kureshi2021when" class="csl-entry" role="listitem">
 Kureshi, Yasser. 2021. <span>“When Judges Defy Dictators: An Audience-Based Framework to Explain the Emergence of Judicial Assertiveness Against Authoritarian Regimes.”</span> <em>Comparative Politics</em> 53 (2): 233–57. <a href="https://doi.org/10.5129/001041521x15899127697291">https://doi.org/10.5129/001041521x15899127697291</a>.
-</div>
-<div id="ref-malik2025shifting" class="csl-entry" role="listitem">
-Malik, Zainab. 2025. <span>“Shifting the Scales: How Pakistan’s 27th Amendment Undermines Judicial Independence and Cements Executive Dominance.”</span> ConstitutionNet, International IDEA, 28 November 2025. <a href="https://constitutionnet.org/news/voices/shifting-scales-how-pakistans-27th-amendment-undermines-judicial-independence">https://constitutionnet.org/news/voices/shifting-scales-how-pakistans-27th-amendment-undermines-judicial-independence</a>.
-</div>
-<div id="ref-moustafa2003law" class="csl-entry" role="listitem">
-Moustafa, Tamir. 2003. <span>“Law Versus the State: The Judicialization of Politics in Egypt.”</span> <em>Law &amp; Social Inquiry</em> 28 (4): 883–930. <a href="https://doi.org/10.1111/j.1747-4469.2003.tb00826.x">https://doi.org/10.1111/j.1747-4469.2003.tb00826.x</a>.
-</div>
-<div id="ref-moustafa2014law" class="csl-entry" role="listitem">
-———. 2014. <span>“Law and Courts in Authoritarian Regimes.”</span> <em>Annual Review of Law and Social Science</em> 10 (1): 281–99. <a href="https://doi.org/10.1146/annurev-lawsocsci-110413-030532">https://doi.org/10.1146/annurev-lawsocsci-110413-030532</a>.
 </div>
 <div id="ref-popova2010political" class="csl-entry" role="listitem">
 Popova, Maria. 2010. <span>“Political Competition as an Obstacle to Judicial Independence: Evidence from Russia and Ukraine.”</span> <em>Comparative Political Studies</em> 43 (10): 1202–29. <a href="https://doi.org/10.1177/0010414010369075">https://doi.org/10.1177/0010414010369075</a>.
 </div>
 <div id="ref-rajah2012authoritarian" class="csl-entry" role="listitem">
 Rajah, Jothie. 2012. <em>Authoritarian Rule of Law: Legislation, Discourse and Legitimacy in Singapore</em>. Cambridge University Press. <a href="https://doi.org/10.1017/CBO9780511998201">https://doi.org/10.1017/CBO9780511998201</a>.
-</div>
-<div id="ref-riosfigueroa2025courts" class="csl-entry" role="listitem">
-Ríos-Figueroa, Julio, and Fiona Shen-Bayh. 2025. <span>“Courts in the Global South.”</span> <em>Annual Review of Political Science</em> 28 (1): 151–71. <a href="https://doi.org/10.1146/annurev-polisci-040623-113225">https://doi.org/10.1146/annurev-polisci-040623-113225</a>.
 </div>
 <div id="ref-shenbayh2018strategies" class="csl-entry" role="listitem">
 Shen-Bayh, Fiona. 2018. <span>“Strategies of Repression: Judicial and Extrajudicial Methods of Autocratic Survival.”</span> <em>World Politics</em> 70 (3): 321–57. <a href="https://doi.org/10.1017/S0043887118000047">https://doi.org/10.1017/S0043887118000047</a>.
@@ -525,14 +497,11 @@ Silverstein, Gordon. 2008. <span>“Singapore: The Exception That Proves Rules M
 <div id="ref-stern2013environmental" class="csl-entry" role="listitem">
 Stern, Rachel E. 2013. <em>Environmental Litigation in China: A Study in Political Ambivalence</em>. Cambridge University Press. <a href="https://doi.org/10.1017/CBO9781139096614">https://doi.org/10.1017/CBO9781139096614</a>.
 </div>
+<div id="ref-tamanaha2004rule" class="csl-entry" role="listitem">
+Tamanaha, Brian Z. 2004. <em>On the Rule of Law: History, Politics, Theory</em>. Cambridge University Press. <a href="https://doi.org/10.1017/CBO9780511812378">https://doi.org/10.1017/CBO9780511812378</a>.
+</div>
 <div id="ref-toharia1975judicial" class="csl-entry" role="listitem">
 Toharia, José J. 1975. <span>“Judicial Independence in an Authoritarian Regime: The Case of Contemporary Spain.”</span> <em>Law &amp; Society Review</em> 9 (3): 475–96. <a href="https://doi.org/10.2307/3053168">https://doi.org/10.2307/3053168</a>.
-</div>
-<div id="ref-wang2015tying" class="csl-entry" role="listitem">
-Wang, Yuhua. 2015. <em>Tying the Autocrat’s Hands: The Rise of the Rule of Law in China</em>. Cambridge University Press. <a href="https://doi.org/10.1017/CBO9781107785342">https://doi.org/10.1017/CBO9781107785342</a>.
-</div>
-<div id="ref-zhang2023anticorruption" class="csl-entry" role="listitem">
-Zhang, Peng. 2023. <span>“Anti-Corruption Campaign, Political Connections, and Court Bias: Evidence from Chinese Corporate Lawsuits.”</span> <em>Journal of Public Economics</em> 222: 104861. <a href="https://doi.org/10.1016/j.jpubeco.2023.104861">https://doi.org/10.1016/j.jpubeco.2023.104861</a>.
 </div>
 </div>
 </section></section>

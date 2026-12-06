@@ -19,46 +19,91 @@ bibliography: ../references.bib
 source("utils/globals.R")
 ```
 
-## Assessment
+## {background-image="img/survey-qr.png" background-size="contain" background-color="#361a54" footer="false" state="survey"}
 
--   before you start writing, make sure to:
-
-    -   read the Assessment page on the website extremely carefully
-
-    -   read the FAQ page on the website
-
-    -   consult the lecture slides on the research paper
-
-## Assessment: write clearly {.smaller}
-
-**What was the hypothesis in this paper?**
-
-> South Africa is a noteworthy example of a country who created a constitutional court in order to successfully transition into democratization. This decision came at the cost of changing the jurisdictional scope and hierarchical standing of the Appellate division, now known as the Supreme Court of Appeal (SCA). This shift in the SCA’s jurisdictional scope and hierarchical standing allowed the Constitutional Court of South Africa (CC) to form a constitutional precedent, which I hypothesize increased the CC’s effectiveness and consequently contributed to South Africa’s successful transition into a democratic regime.
+```{=html}
+<style>
+.reveal-viewport.survey .slide-logo { display: none !important; }
+</style>
+```
 
 ## Courts without democracy
 
--   most theories of courts assume a liberal democracy: elected politicians, an independent judiciary, a public that can punish
+-   most theories of courts assume a liberal democracy with elected politicians, an independent judiciary and a public that can punish
 
 -   most of the world's courts operate without at least one of those [@coppedge2026vdem]
 
--   this week: why autocrats build courts, what those courts do and when they turn on their makers
+-   this week: why autocrats build courts, how they contain them and when courts bite
 
--   and what this says about a literature written mostly about the US and Europe
+## What is an autocracy?
+
+-   V-Dem distinguishes two types [@coppedge2026vdem]
+
+    -   in a **closed autocracy** there are no multiparty elections for the chief executive or the legislature
+
+    -   in an **electoral autocracy** multiparty elections exist in law but fall short of being free and fair
 
 # Why autocrats build courts
 
-## What are courts for in an autocracy? {.smaller}
+## Courts are a double-edged sword
 
-| function | what the ruler gets | examples |
-|------------------------|----------------------------------|------------------------------------------|
-| social control | dissent handled as law, not repression | Singapore's defamation suits |
-| legitimation | power dressed as legality | Marcos's Philippines, Sadat's Egypt [@ginsburg2008rule] |
-| administrative discipline | courts watch local officials | China's administrative litigation [@cao2023suing] |
-| credible commitment | investors trust property rights | Egypt [@moustafa2003law] |
-| blame-shifting | judges take the blame | Egypt's privatization and rent control [@moustafa2003law] |
-| repressing rivals | trials discipline insiders | @shenbayh2018strategies |
+```{mermaid}
+%%| fig-width: 10
+flowchart LR
+  A[autocrat<br/>builds a court] --> V[court needs<br/>some autonomy]
+  V --> B[benefits<br/>for the regime]
+  V --> R[risk of rulings<br/>against the regime]
+  R --> C[regime contains<br/>the court]
+  R --> K[court bites]
+```
 
--   each function needs a somewhat believable court [@ginsburg2008rule; @moustafa2014law]
+::: {style="font-size: 0.6em;"}
+See @ginsburg2008rule
+:::
+
+## Courts as a tool of rule
+
+-   **social control**: courts help maintain order and sideline opponents [@ginsburg2008rule]
+
+    -   postcolonial African autocrats were more likely to use courts against rivals inside the ruling elite than against outsiders [@shenbayh2018strategies]
+
+-   **legitimation**: courts give the image of constraints on arbitrary rule [@ginsburg2008rule]
+
+    -   this only works if judges sometimes rule against the regime
+
+## Courts as a tool of government
+
+-   **discipline**: courts help rulers monitor their officials [@ginsburg2008rule]
+
+    -   Chinese local governments lose more often when cases are heard outside their county [@cao2023suing]
+
+-   **commitment**: independent courts reassure investors
+
+    -   Dubai gave its financial centre a separate common law system with its own courts [@carballo2007law]
+
+-   **blame-shifting**: judges carry out controversial reforms at a lower political cost [@ginsburg2008rule]
+
+## Not all autocratic courts are alike
+
+```{r vdemregime, warning=FALSE, message=FALSE}
+#| fig-cap: "Source: @coppedge2026vdem"
+vdemdata::vdem |>
+  filter(year == max(year)) |>
+  select(country_name, v2x_regime, v2juhcind_osp) |>
+  drop_na() |>
+  mutate(regime = factor(v2x_regime, levels = 0:3,
+                         labels = c("closed autocracy", "electoral autocracy",
+                                    "electoral democracy", "liberal democracy"))) |>
+  ggplot(aes(x = regime, y = v2juhcind_osp)) +
+  geom_boxplot(outlier.shape = NA) +
+  geom_jitter(width = 0.15, alpha = 0.3) +
+  geom_text(data = function(d) filter(d, country_name %in% c("Singapore", "United Arab Emirates", "Hungary", "Poland", "Venezuela", "United States of America")),
+            aes(label = country_name), hjust = -0.1, size = 3) +
+  theme_minimal() +
+  labs(x = NULL, y = "High court independence (0-4)",
+       title = "Judicial independence by regime type",
+       subtitle = "V-Dem, latest year; Regimes of the World classification")
+```
 
 ## Insurance theory of court power
 
@@ -88,35 +133,33 @@ source("utils/globals.R")
 
 ![Ernesto Zedillo during his presidency](img/zedillo.png){width="600"}
 
-## Independence by regime type
+# How regimes contain courts
 
-```{r vdemregime, warning=FALSE, message=FALSE}
-#| fig-cap: "Source: @coppedge2026vdem"
-vdemdata::vdem |>
-  filter(year == max(year)) |>
-  select(country_name, v2x_regime, v2juhcind_osp) |>
-  drop_na() |>
-  mutate(regime = factor(v2x_regime, levels = 0:3,
-                         labels = c("closed autocracy", "electoral autocracy",
-                                    "electoral democracy", "liberal democracy"))) |>
-  ggplot(aes(x = regime, y = v2juhcind_osp)) +
-  geom_boxplot(outlier.shape = NA) +
-  geom_jitter(width = 0.15, alpha = 0.3) +
-  geom_text(data = function(d) filter(d, country_name %in% c("Singapore", "United Arab Emirates", "Hungary", "Poland", "Venezuela", "United States of America")),
-            aes(label = country_name), hjust = -0.1, size = 3) +
-  theme_minimal() +
-  labs(x = NULL, y = "High court independence (0-4)",
-       title = "Judicial independence by regime type",
-       subtitle = "V-Dem, latest year; Regimes of the World classification")
-```
+## Rule of law and rule by law
 
-## Judicial power over time
+-   under the **rule of law**, "the law is preeminent and can serve as a check against the abuse of power"
+
+-   under **rule by law**, "the law can serve as a mere tool for a government that suppresses in a legalistic fashion" [Li Shuguang, quoted in @tamanaha2004rule, 3]
+
+## How do regimes contain courts?
+
+-   regimes rarely need to attack judges openly [@ginsburg2008rule]
+
+    -   judges learn **self-restraint** where the regime's core interests are at stake
+
+    -   political cases go to special courts in a **fragmented** judicial system
+
+    -   procedural rules limit **access** to courts
+
+    -   the lawyers and activists who support courts are **weakened**
+
+## Judicial constraints can erode quickly
 
 ```{r vdemautocracies}
 #| fig-cap: "Source: @coppedge2026vdem"
 vdemdata::plot_indicator("v2x_jucon",
                          min_year = 1970,
-                         countries = c("Egypt", "China", "Russia", "Venezuela", "Hungary")) +
+                         countries = c("Türkiye", "China", "Russia", "Venezuela", "Hungary")) +
   theme_minimal() +
   theme(legend.position = "bottom") +
   scale_x_continuous() +
@@ -125,8 +168,6 @@ vdemdata::plot_indicator("v2x_jucon",
        subtitle = "V-Dem index 'judicial constraints on the executive'") +
   guides(linetype = "none")
 ```
-
-# The dual state
 
 ## The dual state {.smaller}
 
@@ -141,8 +182,6 @@ vdemdata::plot_indicator("v2x_jucon",
 -   scholars have applied the concept to Francoist Spain, Russia, China and Singapore [@hendley2022legal]
 
     -   in China environmental litigation lets lawyers probe the boundary of what is politically possible [@stern2013environmental]
-
--   for the study of courts it means that country-level independence scores average over two very different things
 
 ## Judicial independence in Francoist Spain
 
@@ -164,64 +203,63 @@ vdemdata::plot_indicator("v2x_jucon",
 
     -   e.g. the same judge handling ordinary cases can be twisting the law to enable the persecution of dissidents
 
-## China {.smaller}
-
--   **tying the autocrat's hands**: courts treat commercial cases more fairly where the party needs foreign investors [@wang2015tying]
-
--   **suing the government**: administrative litigation lets citizens challenge local officials; transferring such cases outside the local county raised the chance of the local government losing by about 4 percentage points [@cao2023suing]
-
--   **anti-corruption and court bias**: politically connected listed firms won more often in commercial disputes until the anti-corruption campaign after 2012 weakened the advantage [@zhang2023anticorruption]
-
--   courts work for the centre against local officials and connected firms, and stop where the centre's own power begins
-
-## Rule by law in Singapore {.smaller}
+## Rule by law in Singapore
 
 -   Singapore has no special tribunals, and its courts rank highly for efficiency and reliability [@silverstein2008singapore]
 
--   the same courts have bankrupted opposition politicians through defamation suits brought by ministers
-
--   the regime uses legislation to police the press, lawyers, religion and public order [@rajah2012authoritarian]
+-   the ruling party sidelined opponents through new laws and constitutional amendments while respecting formal judicial independence [@ginsburg2008rule]
 
 -   **authoritarian rule of law** uses legislation and legal procedure to make illiberal rule look legitimate [@rajah2012authoritarian]
 
--   Singapore's courts score well on formal independence but do not constrain the government politically [@ginsburg2008rule]
+## Weakening support networks
+
+-   courts rely on lawyers, activists and associations that bring cases and defend judges under attack [@ginsburg2008rule]
+
+-   regimes can go after these networks instead of the courts
+
+    -   Turkey has prosecuted lawyers on a large scale since the 2016 coup attempt
+
+    -   Belarus has disbarred lawyers for apparently political reasons since 2020
 
 # When courts bite
 
-## When do courts in autocracies bite? {.smaller}
+## Chile's constitutional court
 
-| condition | mechanism | evidence |
-|-------------------|------------------------------------|--------------------------------------------|
-| audiences | a bar, press or public backs the judges | Pakistan's lawyers [@ghias2010miscarriage; @kureshi2021when] |
-| low competition | rulers interfere when the opposition might win | Russia and Ukraine [@popova2010political], election fraud [@harvey2022can] |
-| fragmentation | divided rulers cannot punish judges | [@helmke2009regimes] |
-| elections | independence reforms and support networks back judges | Kenya 2017 [@gerzso2023judicial] |
-| international audiences | investors, donors, accession talks | Egypt's investors [@moustafa2003law] |
-| dual state | independence survives in the normative state only | Spain, Russia, China |
+-   the junta's 1980 constitution created a court that could uphold it even against the dictatorship [@barros2002constitutionalism]
 
-## Lawyers against the regime {.smaller}
+    -   the court insisted on a tribunal to oversee the 1988 plebiscite
+
+    -   Pinochet lost the plebiscite and Chile returned to democracy
+
+-   the ordinary courts did not constrain the regime, although they were formally independent [@ginsburg2008rule]
+
+## Lawyers against the regime
+
+-   judges become more assertive as the audiences they care about grow independent of the regime [@kureshi2021when]
 
 -   in 2007 lawyers protested for two years after Musharraf suspended Pakistan's chief justice [@ghias2010miscarriage]
 
     -   the chief justice was restored in 2009 after a lawyers' long march
 
-    -   in 2025 the 27th Amendment moved constitutional cases to a new Federal Constitutional Court [@malik2025shifting]
-
 -   the **legal complex** of lawyers and judges drives advances or retreats from political liberalism [@halliday2007fighting]
 
-## Lawyers against the regime {.smaller}
+## When rulers are weak or divided
 
--   the same complex can be captured when regimes prosecute or disbar lawyers
+-   judges usually challenge a regime's core interests only when it appears to be on its way out [@ginsburg2008rule]
 
-    -   Turkey has prosecuted more than a thousand lawyers since the 2016 coup attempt [@humanrightswatch2019lawyers]
+-   divided rulers find it harder to punish judges [@helmke2009regimes]
 
-    -   Belarus has disbarred lawyers for apparently political reasons since 2020 [@helsinkifoundationforhumanrights2021public]
+    -   in Chile, pluralism within the junta made institutional limits possible [@barros2002constitutionalism]
 
--   audiences matter because a judge who rules against the regime needs someone to notice
+## Does political competition help?
 
-## Elections and annulments {.smaller}
+-   outside consolidated democracies, intense competition makes obedient courts more valuable to incumbents [@popova2010political]
 
--   courts in competitive authoritarian and hybrid regimes are most exposed when they rule on elections, and that is also when they are most watched
+    -   courts favoured pro-government candidates in competitive Ukraine but not in less competitive Russia
+
+-   formal independence reduces election fraud only when competition is low and the ruling party has little reason to intervene [@harvey2022can]
+
+## Elections and annulments
 
 -   in 2017 Kenya's Supreme Court annulled the presidential election, a first in Africa [@gerzso2023judicial]
 
@@ -231,22 +269,8 @@ vdemdata::plot_indicator("v2x_jucon",
 
     -   the Supreme Court of Appeal upheld the ruling and the opposition won the rerun
 
--   in both cases the outcome depended on whether the government complied and how the opposition and voters responded
-
-## Courts in the Global South {.smaller}
-
--   most research on courts takes North American and Western European democracies as its baseline [@riosfigueroa2025courts]
-
--   most of the world's courts sit in weaker states alongside customary and religious forums [@riosfigueroa2025courts]
-
--   independence and compliance mean something different when the ruling party is the state and the state barely reaches the village
-
--   research designs travel badly too, since court archives are patchy and records can vanish [@riosfigueroa2025courts]
-
--   research on the Global South finds courts often effective by standards different from the North [@riosfigueroa2025courts]
-
--   which findings about courts would you expect to hold in Lagos, Lahore or Lima?
-
-## Can a court be independent in an undemocratic state?
+::: notes
+V-Dem codes both countries as electoral autocracies in the year of the disputed election (Kenya 2017, Malawi 2019)
+:::
 
 ## References
