@@ -6,8 +6,6 @@ Why do authoritarian rulers build (independent) courts? This week we look at wha
 
 {{< include _readings/week10.md >}}
 
-<!--
 ## Lecture slides
 
 [Week 10](lectures/10-authoritarian-regimes.html)
--->

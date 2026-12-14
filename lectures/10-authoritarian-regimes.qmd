@@ -27,13 +27,13 @@ source("utils/globals.R")
 </style>
 ```
 
-## Courts without democracy
+## Courts in autocracies
 
 -   most theories of courts assume a liberal democracy with elected politicians, an independent judiciary and a public that can punish
 
 -   most of the world's courts operate without at least one of those [@coppedge2026vdem]
 
--   this week: why autocrats build courts, how they contain them and when courts bite
+-   this week: why autocrats build courts, how they contain them and when courts resist
 
 ## What is an autocracy?
 
@@ -45,7 +45,7 @@ source("utils/globals.R")
 
 # Why autocrats build courts
 
-## Courts are a double-edged sword
+## Benefits and risks
 
 ```{mermaid}
 %%| fig-width: 10
@@ -54,14 +54,14 @@ flowchart LR
   V --> B[benefits<br/>for the regime]
   V --> R[risk of rulings<br/>against the regime]
   R --> C[regime contains<br/>the court]
-  R --> K[court bites]
+  R --> K[court resists]
 ```
 
 ::: {style="font-size: 0.6em;"}
 See @ginsburg2008rule
 :::
 
-## Courts as a tool of rule
+## Functions of courts
 
 -   **social control**: courts help maintain order and sideline opponents [@ginsburg2008rule]
 
@@ -71,7 +71,7 @@ See @ginsburg2008rule
 
     -   this only works if judges sometimes rule against the regime
 
-## Courts as a tool of government
+## Functions of courts
 
 -   **discipline**: courts help rulers monitor their officials [@ginsburg2008rule]
 
@@ -83,7 +83,7 @@ See @ginsburg2008rule
 
 -   **blame-shifting**: judges carry out controversial reforms at a lower political cost [@ginsburg2008rule]
 
-## Not all autocratic courts are alike
+## Independence by regime type
 
 ```{r vdemregime, warning=FALSE, message=FALSE}
 #| fig-cap: "Source: @coppedge2026vdem"
@@ -93,12 +93,17 @@ vdemdata::vdem |>
   drop_na() |>
   mutate(regime = factor(v2x_regime, levels = 0:3,
                          labels = c("closed autocracy", "electoral autocracy",
-                                    "electoral democracy", "liberal democracy"))) |>
+                                    "electoral democracy", "liberal democracy")),
+         x = as.numeric(regime) + runif(n(), -0.15, 0.15),
+         label = case_when(country_name == "United States of America" ~ "United States",
+                           country_name == "United Arab Emirates" ~ "UAE",
+                           country_name %in% c("Singapore", "Hungary", "Poland", "Venezuela") ~ country_name)) |>
   ggplot(aes(x = regime, y = v2juhcind_osp)) +
   geom_boxplot(outlier.shape = NA) +
-  geom_jitter(width = 0.15, alpha = 0.3) +
-  geom_text(data = function(d) filter(d, country_name %in% c("Singapore", "United Arab Emirates", "Hungary", "Poland", "Venezuela", "United States of America")),
-            aes(label = country_name), hjust = -0.1, size = 3) +
+  geom_point(aes(x = x), alpha = 0.3) +
+  geom_point(data = function(d) filter(d, !is.na(label)), aes(x = x), size = 2) +
+  ggrepel::geom_text_repel(aes(x = x, label = label), size = 3.5, na.rm = TRUE,
+                           box.padding = 0.5, min.segment.length = 0, seed = 1) +
   theme_minimal() +
   labs(x = NULL, y = "High court independence (0-4)",
        title = "Judicial independence by regime type",
@@ -115,7 +120,15 @@ vdemdata::vdem |>
 
     -   they can also protect the former ruling party once it is in opposition
 
-## 1994 judicial reform in Mexico {.smaller}
+## Insurance theory of court power
+
+-   this only works where the ruling party expects to lose power
+
+    -   entrenched autocrats rarely expect to lose power, so they build courts for other reasons
+
+-   outside consolidated democracies, intense competition makes obedient courts more valuable to incumbents [@popova2010political]
+
+## 1994 judicial reform in Mexico
 
 -   after winning elections in 1994 president Ernesto Zedillo decided to make the Mexican judiciary more independent and powerful – why?
 
@@ -125,13 +138,35 @@ vdemdata::vdem |>
 
     -   the reform gave the Mexican Supreme Court more power to circumscribe (federal and state) government policy
 
--   the 2024 reform replaced the court with nine justices elected by popular vote in 2025
-
-    -   V-Dem's score for Mexico's high court independence fell by more than half in 2025 [@coppedge2026vdem]
-
 ## 1994 judicial reform in Mexico
 
 ![Ernesto Zedillo during his presidency](img/zedillo.png){width="600"}
+
+## Insurance or obedient courts?
+
+-   Mexico was not a consolidated democracy in 1994, so @popova2010political would expect the ruling party to keep the courts obedient
+
+-   instead the reform made the Supreme Court more independent, and it stayed so after the ruling party lost power in 2000 [@coppedge2026vdem]
+
+-   the 2024 reform replaced the court with nine justices elected by popular vote in 2025
+
+## Judicial independence in Mexico
+
+```{r vdemmexico}
+#| fig-cap: "Source: @coppedge2026vdem"
+vdemdata::vdem |>
+  filter(country_name == "Mexico", year >= 1970) |>
+  ggplot(aes(x = year, y = v2juhcind_osp)) +
+  geom_vline(xintercept = c(1994, 2024), linetype = "dashed", colour = "grey50") +
+  annotate("text", x = c(1994, 2024), y = 3.8, label = c("1994 reform", "2024 reform"),
+           hjust = 1.05, size = 3.5) +
+  geom_line(linewidth = 1) +
+  scale_y_continuous(limits = c(0, 4)) +
+  theme_minimal() +
+  labs(x = NULL, y = "High court independence (0-4)",
+       title = "High court independence in Mexico",
+       subtitle = "V-Dem, 1970-2025")
+```
 
 # How regimes contain courts
 
@@ -153,7 +188,7 @@ vdemdata::vdem |>
 
     -   the lawyers and activists who support courts are **weakened**
 
-## Judicial constraints can erode quickly
+## Judicial power over time
 
 ```{r vdemautocracies}
 #| fig-cap: "Source: @coppedge2026vdem"
@@ -168,6 +203,14 @@ vdemdata::plot_indicator("v2x_jucon",
        subtitle = "V-Dem index 'judicial constraints on the executive'") +
   guides(linetype = "none")
 ```
+
+## Autocratic legalism
+
+-   **autocratic legalism** is when "electoral mandates plus constitutional and legal change are used in the service of an illiberal agenda" [@scheppele2018autocratic]
+
+-   Hungary under Orbán is the archetypal case, and the constitutional court was one of the first targets
+
+-   Erdoğan and Orbán added judges to their constitutional courts while giving them more cases to decide
 
 ## The dual state {.smaller}
 
@@ -211,7 +254,7 @@ vdemdata::plot_indicator("v2x_jucon",
 
 -   **authoritarian rule of law** uses legislation and legal procedure to make illiberal rule look legitimate [@rajah2012authoritarian]
 
-## Weakening support networks
+## Support networks
 
 -   courts rely on lawyers, activists and associations that bring cases and defend judges under attack [@ginsburg2008rule]
 
@@ -221,7 +264,7 @@ vdemdata::plot_indicator("v2x_jucon",
 
     -   Belarus has disbarred lawyers for apparently political reasons since 2020
 
-# When courts bite
+# When courts resist
 
 ## Chile's constitutional court
 
@@ -233,7 +276,7 @@ vdemdata::plot_indicator("v2x_jucon",
 
 -   the ordinary courts did not constrain the regime, although they were formally independent [@ginsburg2008rule]
 
-## Lawyers against the regime
+## Lawyers and judges
 
 -   judges become more assertive as the audiences they care about grow independent of the regime [@kureshi2021when]
 
@@ -243,7 +286,7 @@ vdemdata::plot_indicator("v2x_jucon",
 
 -   the **legal complex** of lawyers and judges drives advances or retreats from political liberalism [@halliday2007fighting]
 
-## When rulers are weak or divided
+## Weak or divided rulers
 
 -   judges usually challenge a regime's core interests only when it appears to be on its way out [@ginsburg2008rule]
 
@@ -251,26 +294,32 @@ vdemdata::plot_indicator("v2x_jucon",
 
     -   in Chile, pluralism within the junta made institutional limits possible [@barros2002constitutionalism]
 
-## Does political competition help?
+## Political competition
 
--   outside consolidated democracies, intense competition makes obedient courts more valuable to incumbents [@popova2010political]
-
-    -   courts favoured pro-government candidates in competitive Ukraine but not in less competitive Russia
+-   courts favoured pro-government candidates in competitive Ukraine but not in less competitive Russia [@popova2010political]
 
 -   formal independence reduces election fraud only when competition is low and the ruling party has little reason to intervene [@harvey2022can]
 
-## Elections and annulments
+## Election disputes
 
--   in 2017 Kenya's Supreme Court annulled the presidential election, a first in Africa [@gerzso2023judicial]
+-   in 2017 Kenya's Supreme Court annulled the presidential election, a first in Africa
+
+    -   @gerzso2023judicial links this to the 2010 constitution, which shielded judges from the executive and mobilized their support networks
 
     -   the opposition boycotted the rerun and the president attacked the judges
+
+::: notes
+V-Dem codes Kenya as an electoral autocracy in 2017
+:::
+
+## Election disputes
 
 -   in 2020 Malawi's Constitutional Court annulled the 2019 presidential election over widespread irregularities
 
     -   the Supreme Court of Appeal upheld the ruling and the opposition won the rerun
 
 ::: notes
-V-Dem codes both countries as electoral autocracies in the year of the disputed election (Kenya 2017, Malawi 2019)
+V-Dem codes Malawi as an electoral autocracy in 2019
 :::
 
 ## References
