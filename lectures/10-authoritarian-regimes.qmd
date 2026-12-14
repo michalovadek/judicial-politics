@@ -19,14 +19,6 @@ bibliography: ../references.bib
 source("utils/globals.R")
 ```
 
-## {background-image="img/survey-qr.png" background-size="contain" background-color="#361a54" footer="false" state="survey"}
-
-```{=html}
-<style>
-.reveal-viewport.survey .slide-logo { display: none !important; }
-</style>
-```
-
 ## Courts in autocracies
 
 -   most theories of courts assume a liberal democracy with elected politicians, an independent judiciary and a public that can punish
